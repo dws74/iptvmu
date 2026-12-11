@@ -1,0 +1,90 @@
+{
+  "timestamp": "2026-12-11T20:22:16.610590",
+  "total": 2141,
+  "checked_groups": [
+    "Кино",
+    "Спорт"
+  ],
+  "groups": {
+    "Прочее": {
+      "total": 1038,
+      "archive": 12,
+      "alive": 424,
+      "flaky": 222,
+      "geo": 361,
+      "dead": 0,
+      "stub": 31,
+      "unverified": 0
+    },
+    "Кино": {
+      "total": 242,
+      "archive": 0,
+      "alive": 80,
+      "flaky": 1,
+      "geo": 63,
+      "dead": 61,
+      "stub": 37,
+      "unverified": 0
+    },
+    "Развлечения": {
+      "total": 343,
+      "archive": 5,
+      "alive": 135,
+      "flaky": 25,
+      "geo": 112,
+      "dead": 48,
+      "stub": 23,
+      "unverified": 0
+    },
+    "Познавательные": {
+      "total": 94,
+      "archive": 0,
+      "alive": 34,
+      "flaky": 5,
+      "geo": 22,
+      "dead": 19,
+      "stub": 14,
+      "unverified": 0
+    },
+    "Мультфильмы": {
+      "total": 97,
+      "archive": 3,
+      "alive": 19,
+      "flaky": 27,
+      "geo": 28,
+      "dead": 0,
+      "stub": 23,
+      "unverified": 0
+    },
+    "Новости": {
+      "total": 70,
+      "archive": 2,
+      "alive": 43,
+      "flaky": 2,
+      "geo": 16,
+      "dead": 3,
+      "stub": 6,
+      "unverified": 0
+    },
+    "Спорт": {
+      "total": 139,
+      "archive": 1,
+      "alive": 60,
+      "flaky": 3,
+      "geo": 22,
+      "dead": 39,
+      "stub": 15,
+      "unverified": 0
+    },
+    "Музыка": {
+      "total": 118,
+      "archive": 1,
+      "alive": 47,
+      "flaky": 0,
+      "geo": 36,
+      "dead": 33,
+      "stub": 2,
+      "unverified": 0
+    }
+  }
+}
