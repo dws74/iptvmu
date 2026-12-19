@@ -1,0 +1,1609 @@
+#EXTM3U x-tvg-url="https://iptvx.one/EPG,https://epg.one/epg.xml.gz"
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/8173.png" group-title="Прочее",Eleven Sports [PL] [4K] [OK]
+http://r9jgzc02.russtv.net/iptv/RDXD2KKG257QK5/20068/index.m3u8
+#EXTINF:-1 group-title="Прочее",Хузур [FHD] [Geo]
+https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",TBN Baltia [FHD] [OK]
+http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8
+#EXTINF:-1 group-title="Прочее",НТС | Севастополь [FHD] [OK]
+https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Север | Ненецкий АО [FHD] [OK]
+https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Енисей | Красноярск [FHD] [Geo]
+https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Свое | Ставрополь [FHD] [OK]
+https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Краснодар | Краснодарский край [FHD] [Geo]
+https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",НВК Саха | Якутия [FHD] [Geo]
+https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",НТРК Магас | Ингушетия [FHD] [OK]
+https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",ТСВ | Приднестровье [FHD] [Geo]
+https://tsv.md/stream/hls/tsv-online/index.m3u8
+#EXTINF:-1 tvg-id="Arkhyz24.ru@SD" tvg-logo="https://i.imgur.com/blAtdkJ.png" group-title="Прочее",Arkhyz 24 [FHD] [OK]
+https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
+#EXTINF:-1 tvg-id="BST.ru@SD" tvg-logo="https://i.imgur.com/IDotHmQ.png" group-title="Прочее",BST [FHD] [OK]
+http://bst.bratsk.ru/hls/bst2/index.m3u8
+#EXTINF:-1 tvg-id="Dacha.ua@SD" tvg-logo="https://i.imgur.com/xq6p9BZ.png" group-title="Прочее",Dacha [FHD] [OK]
+https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
+#EXTINF:-1 tvg-id="Dagestan.ru@SD" tvg-logo="https://i.imgur.com/jumkRvc.png" group-title="Прочее",Dagestan [FHD] [OK]
+https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
+#EXTINF:-1 tvg-id="Dushevnoe.ru@HD" tvg-logo="https://i.imgur.com/vTRHAvD.png" group-title="Прочее",Dushevnoe [FHD] [Geo]
+http://stream.mcquack.net/213/index.m3u8
+#EXTINF:-1 tvg-id="NTVSledstviyeveli.ru@SD" tvg-logo="https://image.tmdb.org/t/p/original/qGCnptpQ9slUAoZ7e5y1Dk4TtjJ.png" group-title="Прочее",NTV Sledstviye veli [Geo-blocked] [FHD] [OK]
+https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8
+#EXTINF:-1 tvg-id="Priklyucheniya.ru@HD" tvg-logo="https://i.imgur.com/qQ6pPPQ.png" group-title="Прочее",Priklyucheniya [FHD] [Geo]
+http://stream.mcquack.net/198/index.m3u8
+#EXTINF:-1 tvg-id="Prima.ru@SD" tvg-logo="https://i.imgur.com/33XGMch.png" group-title="Прочее",Prima (Russia) [FHD] [Geo]
+https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
+#EXTINF:-1 tvg-id="Prodvizhenie.ru@SD" tvg-logo="https://i.imgur.com/KlsnfG9.png" group-title="Прочее",Prodvizhenie [FHD] [OK]
+https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
+#EXTINF:-1 tvg-id="RZDTV.ru@SD" tvg-logo="https://i.imgur.com/lf1r9L6.png" group-title="Прочее",RZD TV [Geo-blocked] [FHD] [Geo]
+http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="S1.ru@SD" tvg-logo="https://i.imgur.com/chNBF5t.png" group-title="Прочее",S1 [Not 24/7] [FHD] [OK]
+https://sitv.ru/hls/stv.m3u8
+#EXTINF:-1 tvg-id="SamaraGIS.ru@SD" tvg-logo="https://samaragis.ru/wp-includes/images/logo.png" group-title="Прочее",Samara-GIS [Not 24/7] [FHD] [OK]
+https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="TKR.ru@SD" tvg-logo="https://i.imgur.com/VqtPB7L.png" group-title="Прочее",TKR [Not 24/7] [FHD] [Geo]
+http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="TravelChannel.ru@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/82/Travel_Channel_International.svg/revision/latest?cb=20191226223708" group-title="Прочее",Travel Channel (Russia) [FHD] [Geo]
+http://stream.mcquack.net/231/index.m3u8
+#EXTINF:-1 tvg-id="TVRain.nl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Tvrain.svg/960px-Tvrain.svg.png" group-title="Прочее",TV Rain [Geo-blocked] [FHD] [OK]
+https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
+#EXTINF:-1 tvg-id="UgraTV.ru@SD" tvg-logo="https://i.imgur.com/561FRwI.png" group-title="Прочее",Ugra-TV [FHD] [Geo]
+https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
+#EXTINF:-1 tvg-id="UniverTV.ru@SD" tvg-logo="https://i.imgur.com/r3u0mxr.png" group-title="Прочее",Univer TV [FHD] [OK]
+https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru@SD" tvg-logo="https://i.imgur.com/W7ste2f.png" group-title="Прочее",Unknown Russia [FHD] [Geo]
+https://cdn.ntv.ru/unknown_russia/playlist.m3u8
+#EXTINF:-1 tvg-id="UnknownRussia.ru@HD" tvg-logo="https://i.imgur.com/W7ste2f.png" group-title="Прочее",Unknown Russia [FHD] [OK]
+http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
+#EXTINF:-1 tvg-id="Vmirezhivotnykh.ru@SD" tvg-logo="https://i.imgur.com/6uotdVQ.png" group-title="Прочее",V mire zhivotnykh [FHD] [Geo]
+http://stream.mcquack.net/241/index.m3u8
+#EXTINF:-1 tvg-id="Volgograd24.ru@SD" tvg-logo="https://i.imgur.com/gFMnaU5.png" group-title="Прочее",Volgograd 24 [FHD] [OK]
+https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8
+#EXTINF:-1 tvg-id="Zhivayapriroda.ru@SD" tvg-logo="https://i.imgur.com/9lHQPdN.png" group-title="Прочее",Zhivaya priroda [FHD] [Geo]
+http://stream.mcquack.net/83/index.m3u8
+#EXTINF:-1 tvg-id="Zhivayapriroda.ru@HD" tvg-logo="https://i.imgur.com/9lHQPdN.png" group-title="Прочее",Zhivaya priroda [FHD] [Geo]
+http://stream.mcquack.net/225/index.m3u8
+#EXTINF:-1 tvg-id="ZvezdaPlus.ru@HD" tvg-logo="https://i.imgur.com/NNmjD9Z.png" group-title="Прочее",Zvezda Plus [FHD] [Geo]
+http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",ТНТ [FHD] [Geo]
+http://s7.merlive.am/tnthd/index.m3u8
+#EXTINF:-1 group-title="Прочее",BBC Earth [PL] [FHD] [OK]
+https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",E! [IL] [FHD] [OK]
+http://23.237.104.106:8080/USA_E/index.m3u8
+#EXTINF:-1 group-title="Прочее",Antena 1 [FHD] [OK]
+https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",HBO [FHD] [OK]
+http://185.227.34.179:8080/hbo-2-hd/index.m3u8
+#EXTINF:-1 group-title="Прочее",Imedi TV [FHD] [OK]
+https://tv.cdn.xsg.ge/imedihd/index.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/4ever-cinema.png" group-title="Прочее",4ever Cinema [FHD] [Geo]
+http://stream.mcquack.net/258/index.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/4ever-drama.png" group-title="Прочее",4ever Drama [FHD] [Geo]
+http://stream.mcquack.net/260/index.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/4ever-theater.png" group-title="Прочее",4ever Theater [FHD] [Geo]
+http://stream.mcquack.net/259/index.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/ukraina/rybalka.png" group-title="Прочее",Рибалка ТВ UA [FHD] [OK]
+https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Channel 23 IL [FHD] [OK]
+https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/IL/kan11.png" group-title="Прочее",KAN 11 IL [FHD] [OK]
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://karnei4.github.io/convert/logo-z/5b19f693393bf76c409ff96010cce664.png" group-title="Прочее",ПРИМА (Красноярск) [FHD] [OK]
+http://88.212.15.50/live/prima_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/429.png" group-title="Прочее",C1 (Сургут) [FHD] [OK]
+https://cdn4.skygo.mn/live/disk1/C1/DASH-FTA/C1.mpd
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/6425.png" group-title="Прочее",TVN [PL] [FHD] [OK]
+https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/N993msF.png" group-title="Прочее",Vox Music TV [FHD] [FLAKY]
+http://92.114.85.87:8016/play/a00a/index.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/11406.png" group-title="Прочее",Paramount Network [PL] [FHD] [OK]
+http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/11407.png" group-title="Прочее",CANAL+ 1 [PL] [FHD] [OK]
+http://190.109.2.92:8000/play/a010/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/prDRDZw3/TVR-Logo.png" group-title="Прочее",TVR [FHD] [OK]
+https://unlimited1-us.dps.live/tvr/tvr.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/0782.png" group-title="Прочее",Info TV [FHD] [OK]
+https://lnk5511.bstrm.net/live/687e3fd2679c8d4d68fab65b/hd/manifest.mpd
+#EXTINF:-1 group-title="Прочее",Три Ангела [HD] [OK]
+https://hls.tv.3angels.ru/stream.m3u8
+#EXTINF:-1 group-title="Прочее",Надежда [HD] [Geo]
+https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",СТВ | Беларусь [HD] [OK]
+http://86.57.147.236/HLS/ctvby/playlist.m3u8
+#EXTINF:-1 tvg-id="DumaTV.ru@SD" tvg-logo="https://i.imgur.com/JvlO3PU.png" group-title="Прочее",Duma TV [HD] [OK]
+http://185.23.80.23:8080/DumaTV/index.m3u8
+#EXTINF:-1 tvg-id="MirBelogorya.ru@SD" tvg-logo="https://mirbelogorya.ru/images/logo/Logo_Mir_Belogorya_purple_gradient.png" group-title="Прочее",Mir Belogorya [Geo-blocked] [HD] [OK]
+http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8
+#EXTINF:-1 tvg-id="Oplot2.ru@SD" tvg-logo="https://nettv.live/uploads/allimg/21/1-210123195A80-L.jpg" group-title="Прочее",Oplot 2 [Geo-blocked] [HD] [OK]
+http://91.224.16.9:7779/Oplot_2/index.m3u8
+#EXTINF:-1 tvg-id="RadaTV.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png" group-title="Прочее",Rada TV [HD] [OK]
+https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="SanktPeterburg.ru@HD" tvg-logo="https://i.imgur.com/9At4oG7.png" group-title="Прочее",Sankt-Peterburg [HD] [OK]
+https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
+#EXTINF:-1 tvg-id="TDK42.kz@SD" tvg-logo="https://i.imgur.com/iVhdcS7.png" group-title="Прочее",TDK 42 [HD] [Geo]
+https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TNVTatarstan.ru@SD" tvg-logo="https://i.imgur.com/58u9TQT.png" group-title="Прочее",TNV-Tatarstan [HD] [OK]
+https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
+#EXTINF:-1 tvg-id="Vitebsk.by@SD" tvg-logo="https://i.imgur.com/qr26qQn.png" group-title="Прочее",Vitebsk [HD] [OK]
+https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Vremya.ru@SD" tvg-logo="https://i.imgur.com/jZlj3ga.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Прочее",Vremya [HD] [OK]
+https://cdn4.skygo.mn/live/disk1/Vremya/HLSv3-FTA/Vremya.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Россия Культура [HD] [OK]
+https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="360-podmoskovie" audio-track="rus",360° [HD] [OK]
+https://edge-tv-ll.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/0.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",RTД [HD] [FLAKY]
+http://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",TV BRICS [HD] [OK]
+http://brics.bonus-tv.ru/cdn/brics/russian/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",The Explorers [HD] [OK]
+http://88.218.242.237:8001/The_Explorers_HD
+#EXTINF:-1 group-title="Прочее" tvg-id="zhivi-aktivno" audio-track="rus",Живи активно [HD] [OK]
+http://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="zvezda-plus" audio-track="rus",Звезда Плюс [HD] [Geo]
+http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/mono.ts.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="kongresstv" audio-track="rus",Конгресс ТВ [HD] [OK]
+https://live-4.otcnet.ru/504/135/1080p/index.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Моя планета [HD] [FLAKY]
+http://185.46.16.239:8000/Planeta_HD
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Терра Инкогнита [HD] [OK]
+http://stitch.teletarget.ru/vintera/terra/index.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",ЛДПР ТВ [HD] [OK]
+https://flussonic.mkpnet.ru/tv-0a158c4925e60ceb/video.m3u8
+#EXTINF:-1 group-title="Прочее",Россия 1 (+2) [HD] [OK]
+http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1HD_2.m3u8
+#EXTINF:-1 group-title="Прочее",Россия 1 (+4) [HD] [OK]
+http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1HD_4.m3u8
+#EXTINF:-1 group-title="Прочее",Animal Planet [PL] [HD] [OK]
+http://mfe01.cliptv.az/dash/Animal_Planet_HD345wer.ism/playlist.mpd
+#EXTINF:-1 group-title="Прочее",AXN [PL] [HD] [OK]
+http://170.83.16.50/AXN/index.m3u8
+#EXTINF:-1 group-title="Прочее",Imedi TV [GE] [HD] [OK]
+https://tv.cdn.xsg.ge/imedihd/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Прочее",Junior [IL] [HD] [OK]
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Discovery Channel [IL] [HD] [OK]
+http://213.91.179.28:8000/play/a044
+#EXTINF:-1 group-title="Прочее",Sport 3 [IL] [HD] [OK]
+http://ott.watch/stream/83K27DP6PU/393.m3u8
+#EXTINF:-1 tvg-logo="https://iptv.itv.uz/uploads/iptv/channels/2021/10/28//3949af971384aacf7c3e45bf758dd5b0-q-500x500.jpeg" group-title="Прочее",Россия 1 (+6) [HD] [OK]
+http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1HD_6.m3u8
+#EXTINF:-1 tvg-logo="https://iptv.itv.uz/uploads/iptv/channels/2021/10/28//3949af971384aacf7c3e45bf758dd5b0-q-500x500.jpeg" group-title="Прочее",Россия 1 (+7) [HD] [OK]
+http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1HD_7.m3u8
+#EXTINF:-1 tvg-logo="https://iptv.itv.uz/uploads/iptv/channels/2021/10/28//3949af971384aacf7c3e45bf758dd5b0-q-500x500.jpeg" group-title="Прочее",Россия 1 (+8) [HD] [OK]
+http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1HD_8.m3u8
+#EXTINF:-1 tvg-logo="https://iptv.itv.uz/uploads/iptv/channels/2021/10/28//3949af971384aacf7c3e45bf758dd5b0-q-500x500.jpeg" group-title="Прочее",Россия 1 (+9) [HD] [OK]
+http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1HD_9.m3u8
+#EXTINF:-1 group-title="Прочее",Viasat Serial [HD] [OK]
+http://777905.live.tvstitch.com/playlist.m3u8?master=599&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDUvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA2MDExNzAmc3Q9VS12czVHQmhOdF9WQXJ4bHVYVzR2dw==
+#EXTINF:-1 group-title="Прочее",BAKU TV [HD] [OK]
+https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+#EXTINF:-1 group-title="Прочее",Azstar TV [HD] [OK]
+http://live.azstartv.com/azstar/azstar_1080p/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Az TV [HD] [OK]
+https://s7.iptv-24.net/1455/index.m3u8
+#EXTINF:-1 group-title="Прочее",ARB 24 TV [HD] [OK]
+https://operativmm.az/tvs/arb24/stream/index.m3u8
+#EXTINF:-1 group-title="Прочее",Antena Stars [HD] [OK]
+https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Аквариум [HD] [OK]
+https://m.cdntv.online/f/3z2tyixwanvb/Akvaryum.m3u8
+#EXTINF:-1 group-title="Прочее",Камин [HD] [Geo]
+https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_KAMINTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Астрахань 24 [HD] [OK]
+http://streaming.astrakhan.ru/astrakhan24/tracks-v2a1/index.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/brianskaya-gubernia.png" group-title="Прочее",Брянская Губерния [HD] [OK]
+https://online.guberniya.tv/hls/gub_3500K/Guberniya_HD_3500K.m3u8
+#EXTINF:-1 group-title="Прочее",1TV [HD] [OK]
+https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
+#EXTINF:-1 group-title="Прочее",Shant [HD] [OK]
+http://cdntv.online/high/kf28bzwndi/1888.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/films/kino_and_life.png" group-title="Прочее",Кино и жизнь [HD] [OK]
+https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=ix0NUYiM353oJ7eEIovyVA&e=2066519843&scheme=https
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/DE/rtl.png" group-title="Прочее",RTL (DE) [HD] [OK]
+https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/DE/super-rtl-hd.png" group-title="Прочее",SUPER RTL (DE) [HD] [OK]
+https://dash4.antik.sk/live/test_super_rtl_tizen/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/ukraina/2plus2.png" group-title="Прочее",2+2 [HD] [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba47/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/baltic/kanal-2-ee.png" group-title="Прочее",Kanal 2 EE [HD] [OK]
+https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/kamcha-1.png" group-title="Прочее",Камчатка 1 (Камчатка) [HD] [Geo]
+http://s14131.cdn.ngenix.net/hls/CH_R41_OTT_DV_KAM_KAMCHATKA/variant.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/krasnodar.png" group-title="Прочее",Краснодар (Краснодар) [HD] [OK]
+http://dmi3y-tv.online/hls/smotrim/region/CH_KRASNODARHD_KRDAR.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/enisey-region.png" group-title="Прочее",Енисей (Красноярск) [HD] [Geo]
+http://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/432.png" group-title="Прочее",Осетия Ирыстон [HD] [Geo]
+http://rt-sth-vkaz-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_VKAZ_IRISTON/variant.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/537.png" group-title="Прочее",Ариранг [HD] [OK]
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/films/russky-roman.png" group-title="Прочее",Русский роман [HD] [OK]
+http://dmi3y-tv.online/hls/CH_RUSSKIY_ROMAN.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/6414.png" group-title="Прочее",Sundance TV [PL] [HD] [FLAKY]
+http://92.114.85.87:8003/play/a004/index.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/6415.png" group-title="Прочее",Super Polsat [PL] [HD] [FLAKY]
+http://92.114.85.87:8004/play/a00c/index.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/9656.png" group-title="Прочее",Магнат [HD] [OK]
+http://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png" group-title="Прочее",teleTOON(+ ) [HD] [FLAKY]
+http://92.114.85.87:8009/play/a006/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="Прочее",Cinemax [HD] [OK]
+http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://iptv.itv.uz/uploads/iptv/channels/1539685804_10_16_2018-q-500x500.jpeg" group-title="Прочее",Nat Geo Wild [HD] [OK]
+https://s7.iptv-24.net/1042/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%A2%D0%92%D0%9A_%282015%29.png" group-title="Прочее",ТВК 24 (Красноярск) [HD] [OK]
+http://dmi3y-tv.online/hls/region/CH_TVK24HD_KRSK.m3u8
+#EXTINF:-1 tvg-logo="https://karnei4.github.io/convert/logo-z/a9a2588b882dbe7d4c1206d657243ffa.png" group-title="Прочее",ИНФО 24 (Шадринск) [HD] [Geo]
+http://dmi3y-tv.online/hls/zabava/region/KRG/CH_INFO24HD.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/lipeckoe-vremia.png" group-title="Прочее",Липецкое время (Липецк) [HD] [Geo]
+http://dmi3y-tv.online/hls/zabava/region/LIPETSK/CH_LVREMYAHD.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/vot-tv.png" group-title="Прочее",ВОТ ТВ (Липецк) [HD] [Geo]
+http://dmi3y-tv.online/hls/zabava/region/LIPETSK/CH_VOTTVHD.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",Липецк Тайм (Липецк) [HD] [Geo]
+http://dmi3y-tv.online/hls/zabava/region/LIPETSK/CH_LIPTIMEHD.m3u8
+#EXTINF:-1 tvg-logo="http://myott.tv/images/221.png" group-title="Прочее",КиноТВ [HD] [OK]
+http://ott.watch/stream/83K27DP6PU/221.m3u8
+#EXTINF:-1 tvg-logo="http://epg.one/img2/2832.png" group-title="Прочее",Блокбастер [HD] [OK]
+http://185.184.233.178:5000/udp/225.1.2.68:1234
+#EXTINF:-1 tvg-logo="http://epg.one/img2/2833.png" group-title="Прочее",Хит [HD] [OK]
+http://ott.watch/stream/83K27DP6PU/363.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/11136.png" group-title="Прочее",JTV [PL] [HD] [FLAKY]
+http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/9670.png" group-title="Прочее",Curiosity Stream [HD] [OK]
+http://11.hls.gd/ch556/mono.m3u8?token=anjelika777.v2_WK21djvQo8dpTcChJEWMrDm_mxjBw3NofyrDGkba-wrYyrR4LtKplYDE3HwpXxyNHQmSZ1Y1bHz2YnM
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/9681.png" group-title="Прочее",Luxury [HD] [OK]
+http://s1.tv-nano.com/Luxury_rec/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/11398.png" group-title="Прочее",Наши Города [HD] [OK]
+http://kogalimtv.servicecdn.ru/streams/775_913148/1080n/index.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/11400.png" group-title="Прочее",Девятка ТВ [HD] [Geo]
+http://dmi3y-tv.online/hls/zabava/region/KIROV/CH_9TVHD.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/11402.png" group-title="Прочее",Мамонт ТВ [HD] [Geo]
+http://live-saha.cdnvideo.ru/saha2/mamont_live.smil/tracks-v2a1/mono.m3u8
+#EXTINF:-1 tvg-logo="http://epg.one/img2/1003.png" group-title="Прочее",Пятница [HD] [OK]
+https://bl.rutube.ru/livestream/d90aa86cc5b1d4a7b310c85debcee474/index.m3u8?s=N_clKU9DhT2wtHwrnQNtHg&e=2066519753&scheme=https
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",Колыма+ (Магадан) [HD] [Geo]
+http://dmi3y-tv.online/hls/zabava/region/DV_MGDN/CH_KOLYMAHD.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",Магаданский городской телеканал (Магадан) [HD] [Geo]
+http://dmi3y-tv.online/hls/zabava/region/DV_MGDN/CH_MGDN_MGTK.m3u8
+#EXTINF:-1 tvg-logo="https://dagpravda.ru/wp-content/uploads/oldbitrix/news_files/iblock/3eb/3eb1953b6112b12915170c02beb150f8.png" group-title="Прочее",РГВК Дагестан (Махачкала) [HD] [Geo]
+http://dmi3y-tv.online/hls/zabava/region/MAHACHK/CH_DAGESTAN.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/efir/moskva-24.png" group-title="Прочее",Москва 24 (Москва) [HD] [Geo]
+http://dmi3y-tv.online/hls/zabava/region/MOS/CH_MOSKVA24HD.m3u8
+#EXTINF:-1 tvg-logo="https://karnei4.github.io/convert/logo-z/1fc0bdd16ff53880fb5894a31d40f04d.png" group-title="Прочее",ТЕО ТВ (Москва) [HD] [Geo]
+http://dmi3y-tv.online/hls/zabava/region/MOS/CH_TEOTVHD.m3u8
+#EXTINF:-1 tvg-logo="https://karnei4.github.io/convert/logo-z/c99055a3e2fea6a6837d0e40a575500c.png" group-title="Прочее",АРКТИК ТВ (Мурманск) [HD] [Geo]
+http://dmi3y-tv.online/hls/zabava/region/MURM/CH_ARCTICHD.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/kino-bez-granic.png" group-title="Прочее",Кино без границ [HD] [OK]
+http://185.57.68.33:8091/237/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/2217.png" group-title="Прочее",ТНТ (orig) [HD] [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_TNT.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",СТБ [HD] [OK]
+http://ott.watch/stream/83K27DP6PU/156.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",Интер [HD] [OK]
+https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",ICTV [HD] [OK]
+http://ott.watch/stream/83K27DP6PU/368.m3u8
+#EXTINF:-1 tvg-logo="http://myott.tv/images/157.png" group-title="Прочее",Новий канал [HD] [OK]
+http://ott.watch/stream/83K27DP6PU/157.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/0791.png" group-title="Прочее",LRT Plius [HD] [OK]
+http://ott.watch/stream/83K27DP6PU/353.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/0789.png" group-title="Прочее",LRT TV [HD] [OK]
+http://ott.watch/stream/83K27DP6PU/31.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/7991.png" group-title="Прочее",TV 3 Life [HD] [OK]
+http://ott.watch/stream/83K27DP6PU/373.m3u8
+#EXTINF:-1 group-title="Прочее",Охота и рыбалка [SD] [OK]
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+#EXTINF:-1 group-title="Прочее",Радость Моя [SD] [OK]
+https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Первый Республиканский | ДНР [SD] [OK]
+https://streaming.televizor-24-tochka.ru/live/27.m3u8
+#EXTINF:-1 group-title="Прочее",24 | Луганск [SD] [OK]
+https://streaming.televizor-24-tochka.ru/live/29.m3u8
+#EXTINF:-1 group-title="Прочее",ТНВ Планета | Татарстан [SD] [OK]
+https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Рика | Казахстан [SD] [Geo]
+https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Таврия | Херсонская область [SD] [OK]
+https://streaming.televizor-24-tochka.ru/live/24.m3u8
+#EXTINF:-1 group-title="Прочее",За! | Запорожская область [SD] [OK]
+https://streaming.televizor-24-tochka.ru/live/25.m3u8
+#EXTINF:-1 tvg-id="AstrahanRuTV.ru@SD" tvg-logo="https://i.imgur.com/w4ys6zm.png" group-title="Прочее",Astrahan.Ru TV [SD] [OK]
+https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
+#EXTINF:-1 tvg-id="BigPlanet.ru@SD" tvg-logo="https://i.imgur.com/wyuqWTR.png" group-title="Прочее",Big Planet [SD] [Geo]
+https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="LapkiLive.ru@SD" tvg-logo="https://lapki.live/lapki_og.png" group-title="Прочее",Lapki Live [SD] [Geo]
+https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="NST.ru@SD" tvg-logo="https://i.imgur.com/uv2yxa5.png" group-title="Прочее",NST [SD] [Geo]
+http://stream.mcquack.net/207/index.m3u8
+#EXTINF:-1 tvg-id="NTVLaw.ru@SD" tvg-logo="https://i.imgur.com/3ChnWGg.png" group-title="Прочее",NTV Law [SD] [Geo]
+http://s7.merlive.am/ntvpravo/index.m3u8
+#EXTINF:-1 tvg-id="Pobeda.ru@SD" tvg-logo="https://i.imgur.com/4KiYSln.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Прочее",Pobeda [SD] [OK]
+https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8
+#EXTINF:-1 tvg-id="Prosveshchenie.ru@SD" tvg-logo="https://i.imgur.com/uppFhhq.png" group-title="Прочее",Prosveshchenie [SD] [OK]
+http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
+#EXTINF:-1 tvg-id="RedLine.ru@SD" tvg-logo="https://i.imgur.com/TgZ8Uv1.png" group-title="Прочее",Red Line [SD] [Geo]
+http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
+#EXTINF:-1 tvg-id="Salyam.ru@SD" tvg-logo="https://i.imgur.com/FfULLr1.png" group-title="Прочее",Salyam [SD] [OK]
+https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
+#EXTINF:-1 tvg-id="Sarafan.ru@SD" tvg-logo="https://i.imgur.com/u4q1rMT.png" group-title="Прочее",Sarafan [SD] [Geo]
+http://s7.merlive.am/Sarafan/index.m3u8
+#EXTINF:-1 tvg-id="ShchyolkovskoeTV.ru@SD" tvg-logo="https://i.imgur.com/0us6l04.png" group-title="Прочее",Shchyolkovskoe TV [Not 24/7] [SD] [OK]
+http://stream0.tv41.ru/live.m3u8
+#EXTINF:-1 tvg-id="Telplus.ru@SD" tvg-logo="https://i.imgur.com/1zbcZ3p.png" group-title="Прочее",Telplus [Not 24/7] [SD] [OK]
+https://streaming.astrakhan.ru/telplushd/playlist.m3u8
+#EXTINF:-1 tvg-id="Terra.ua@SD" tvg-logo="https://i.imgur.com/HFY61gj.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Прочее",Terra [SD] [Geo]
+http://stream.mcquack.net/402/index.m3u8
+#EXTINF:-1 tvg-id="Tochkaotryva.ru@SD" tvg-logo="https://tv-stream.ru/uploads/Tochka_Otriva_c4317672bb.svg" group-title="Прочее",Tochka otryva [SD] [Geo]
+http://s7.merlive.am/tochkaotriva/index.m3u8
+#EXTINF:-1 tvg-id="Tonus.ru@SD" tvg-logo="https://i.imgur.com/pGm8QCj.png" group-title="Прочее",Tonus [SD] [OK]
+http://194.143.148.28:8080/Mir24/index.m3u8
+#EXTINF:-1 tvg-id="Usadba.ru@SD" tvg-logo="https://i.imgur.com/mf13haG.png" group-title="Прочее",Usadba [SD] [Geo]
+http://stream.mcquack.net/211/index.m3u8
+#EXTINF:-1 tvg-id="Vetta24.ru@SD" tvg-logo="https://i.imgur.com/zKH1b5k.png" group-title="Прочее",Vetta 24 [Not 24/7] [SD] [OK]
+http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
+#EXTINF:-1 tvg-id="Zoopark.ru@SD" tvg-logo="https://tv-stream.ru/uploads/Zoopark_300h300_zelenyj_vert_0f85755619.svg" group-title="Прочее",Zoopark [SD] [Geo]
+http://s7.merlive.am/zoopark/index.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="2na2" audio-track="rus",2x2 [SD] [OK]
+http://185.23.80.23:8080/2x2/index.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Animal Planet [SD] [Geo]
+http://s7.merlive.am/animalplanet/index.m3u8
+#EXTINF:-1 group-title="Прочее",GDS TV [GE] [SD] [OK]
+https://dost.stream.emsal.im/tv/live.m3u8
+#EXTINF:-1 group-title="Прочее",Agro TV [GE] [SD] [OK]
+https://restr2.bgtv.bg/agro/hls/agro.m3u8
+#EXTINF:-1 group-title="Прочее",ATV [SD] [OK]
+http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
+#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JAN_TV/images/LOGO_HD/image.png" group-title="Прочее",Jan TV [SD] [OK]
+https://d1msejlow1t3l4.cloudfront.net/fta/jantv/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/6437.png" group-title="Прочее",TVP Rozrywka [PL] [SD] [OK]
+http://185.227.34.179:8080/tvp-rozrywka/index.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/9411.png" group-title="Прочее",Ювелирочка [SD] [Geo]
+https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="pervy" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png",Первый [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="rossia1" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png",Россия 1 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="match-tv" tvg-logo="https://ngrch.github.io/iptv/logos/match.png",Матч! [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="ntv" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png",НТВ [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="5kanal-ru" tvg-logo="https://ngrch.github.io/iptv/logos/pyatiy.png",Пятый [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="kultura" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_k.png",Россия К [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="rossia-24" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_24.png",Россия 24 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="karusel" tvg-logo="https://ngrch.github.io/iptv/logos/karusel.png",Карусель [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="otr" tvg-logo="https://ngrch.github.io/iptv/logos/otr.png",ОТР [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="tvcentr" tvg-logo="https://ngrch.github.io/iptv/logos/tv_tsentr.png",ТВ Центр [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="rentv" tvg-logo="https://ngrch.github.io/iptv/logos/ren_tv.png",РЕН ТВ [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="spas" tvg-logo="https://ngrch.github.io/iptv/logos/spas.png",Спас [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="sts" tvg-logo="https://ngrch.github.io/iptv/logos/sts.png",СТС [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="domashny" tvg-logo="https://ngrch.github.io/iptv/logos/domashniy.png",Домашний [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="tv3-ru" tvg-logo="https://ngrch.github.io/iptv/logos/tv3.png",ТВ3 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="piatnica" tvg-logo="https://ngrch.github.io/iptv/logos/pyatnica.png",Пятница [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="zvezda" tvg-logo="https://ngrch.github.io/iptv/logos/zvezda.png",Звезда [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="mir" tvg-logo="https://ngrch.github.io/iptv/logos/mir.png",Мир [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="tnt" tvg-logo="https://ngrch.github.io/iptv/logos/tnt.png",ТНТ [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="muztv" tvg-logo="https://ngrch.github.io/iptv/logos/muz_tv.png",Муз ТВ [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="pervy-mn1" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png",Первый -1 [Geo]
+https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R03_1TV_KLNG/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="pervy-pl1" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png",Первый +1 [Geo]
+https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_SARATOV_1TV/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="pervy-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png",Первый +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="pervy-pl3" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png",Первый +3 [Geo]
+https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R03_OTT_SIB_OMSK_1TV_OMSKOBL/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="pervy-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png",Первый +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="pervy-pl5" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png",Первый +5 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_5/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="pervy-pl6" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png",Первый +6 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_6/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="pervy-pl8" tvg-logo="https://ngrch.github.io/iptv/logos/perviy.png",Первый +8 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_8/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="rossia1-m1" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png",Россия 1 -1 [Geo]
+https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R04_OTT_NW_KLGR_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="rossia1-pl1" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png",Россия 1 +1 [Geo]
+http://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R04_OTT_VLG_SARATOV_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="rossia1-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png",Россия 1 +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="rossia1-pl3" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png",Россия 1 +3 [Geo]
+http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SIB_OMSK_ROSSIA1_OMSKOBL/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="rossia1-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png",Россия 1 +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="rossia1-pl5" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_1.png",Россия 1 +5 [Geo]
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SIB_UUDE_ROSSIA1_ULAN/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="ntv-pl1" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png",НТВ +1 [Geo]
+https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_SARATOV_NTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="ntv-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png",НТВ +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="ntv-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png",НТВ +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="ntv-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png",НТВ +7 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="5kanal-ru-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/pyatiy.png",Пятый +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="5kanal-ru-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/pyatiy.png",Пятый +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="5kanal-ru-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/pyatiy.png",Пятый +7 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="kultura-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_k.png",Россия К +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="kultura-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_k.png",Россия К +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="kultura-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/rossiya_k.png",Россия К +7 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="karusel-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/karusel.png",Карусель +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="karusel-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/karusel.png",Карусель +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="karusel-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/karusel.png",Карусель +7 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="tvcentr-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/tv_tsentr.png",ТВ Центр +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="tvcentr-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/tv_tsentr.png",ТВ Центр +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="tvcentr-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/tv_tsentr.png",ТВ Центр +7 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="rentv-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/ren_tv.png",РЕН ТВ +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="rentv-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/ren_tv.png",РЕН ТВ +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="rentv-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/ren_tv.png",РЕН ТВ +7 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="spas-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/spas.png",Спас +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="spas-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/spas.png",Спас +7 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="sts-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/sts.png",СТС +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="sts-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/sts.png",СТС +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="sts-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/sts.png",СТС +7 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="domashny-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/domashniy.png",Домашний +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="domashny-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/domashniy.png",Домашний +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="domashny-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/domashniy.png",Домашний +7 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="tv3-ru-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/tv3.png",ТВ3 +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="tv3-ru-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/tv3.png",ТВ3 +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="tv3-ru-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/tv3.png",ТВ3 +7 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="piatnica-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/pyatnica.png",Пятница +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_FRIDAY_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="piatnica-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/pyatnica.png",Пятница +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="piatnica-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/pyatnica.png",Пятница +7 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_FRIDAY_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="zvezda-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/zvezda.png",Звезда +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="zvezda-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/zvezda.png",Звезда +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="zvezda-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/zvezda.png",Звезда +7 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="zvezda-plus" tvg-logo="https://ngrch.github.io/iptv/logos/zvezda.png",Звезда Плюс [Geo]
+https://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/index.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="mir-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/mir.png",Мир +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="mir-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/mir.png",Мир +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="mir-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/mir.png",Мир +7 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="tnt-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/tnt.png",ТНТ +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="tnt-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/tnt.png",ТНТ +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="tnt-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/tnt.png",ТНТ +7 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="muztv-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/muz_tv.png",Муз ТВ +2 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_2/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="muztv-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/muz_tv.png",Муз ТВ +4 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="muztv-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/muz_tv.png",Муз ТВ +7 [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее",НТВ Стиль [Geo]
+https://cdn.ntv.ru/th_style/index.m3u8
+#EXTINF:-1 group-title="Прочее",Fashion [OK]
+https://fashionlive.mediacdn.ru/cdn/fashiontv/index.m3u8
+#EXTINF:-1 group-title="Прочее",World Fashion [OK]
+https://cdn.wfc.tv/cdn/stream-rus.m3u8
+#EXTINF:-1 group-title="Прочее",Luxury [OK]
+https://s1.tv-nano.com/Luxury_rec/video.m3u8
+#EXTINF:-1 group-title="Прочее",555 Hunt Fishing TV [OK]
+http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Охотник и рыболов Int. [OK]
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488&scheme=https
+#EXTINF:-1 group-title="Прочее",Тонус [OK]
+http://194.143.148.28/Mir24/index.m3u8
+#EXTINF:-1 group-title="Прочее",Шоу Бенни Хилла [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba62/index.m3u8
+#EXTINF:-1 group-title="Прочее",Мистер Бин [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba45/index.m3u8
+#EXTINF:-1 group-title="Прочее",Retrovision [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rvision/index.m3u8
+#EXTINF:-1 group-title="Прочее",Retrovision Motor [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmotor/index.m3u8
+#EXTINF:-1 group-title="Прочее",Retrovision Кинопанорама [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionkinopanorama/index.m3u8
+#EXTINF:-1 group-title="Прочее",Retrovision Movies [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmovies/index.m3u8
+#EXTINF:-1 group-title="Прочее",Retrovision Classic [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionclassic/index.m3u8
+#EXTINF:-1 group-title="Прочее",Кинозалы 1 [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba82/index.m3u8
+#EXTINF:-1 group-title="Прочее",Кинозалы 2 [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-0/index.m3u8
+#EXTINF:-1 group-title="Прочее",Кинозалы 3 [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-a/index.m3u8
+#EXTINF:-1 group-title="Прочее",Кинозалы 4 [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-b/index.m3u8
+#EXTINF:-1 group-title="Прочее",Кинозалы 5 [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-c/index.m3u8
+#EXTINF:-1 group-title="Прочее",Кинозалы 6s [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-d/index.m3u8
+#EXTINF:-1 group-title="Прочее",Кинозалы 7 [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-e/index.m3u8
+#EXTINF:-1 group-title="Прочее",Кинозалы 8 [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/index.m3u8
+#EXTINF:-1 group-title="Прочее",Кинозалы 9 [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/index.m3u8
+#EXTINF:-1 group-title="Прочее",Кинозалы 10 [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-p/index.m3u8
+#EXTINF:-1 group-title="Прочее",Кинозалы 11 [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-v/index.m3u8
+#EXTINF:-1 group-title="Прочее",Кинозалы 12 [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-z/index.m3u8
+#EXTINF:-1 group-title="Прочее",Кинозалы 13 [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba64/index.m3u8
+#EXTINF:-1 group-title="Прочее",Кинозалы 14 [OK]
+https://rpn3.bozztv.com/dvrfl07/ushba65/index.m3u8
+#EXTINF:-1 group-title="Прочее",100% Любовь [OK]
+https://stream.smotrim.ru/hls3/fasttv01/playlist_1.m3u8
+#EXTINF:-1 group-title="Прочее",100% Мужское [OK]
+https://stream.smotrim.ru/hls3/fasttv02/playlist_1.m3u8
+#EXTINF:-1 group-title="Прочее",100% Классика [OK]
+https://stream.smotrim.ru/hls3/fasttv03/playlist_1.m3u8
+#EXTINF:-1 group-title="Прочее",100% Праздник [OK]
+https://stream.smotrim.ru/hls3/fasttv04/playlist_1.m3u8
+#EXTINF:-1 group-title="Прочее",100% Детское [OK]
+https://stream.smotrim.ru/hls3/fasttv05/playlist_1.m3u8
+#EXTINF:-1 group-title="Прочее",100% Факты [OK]
+https://stream.smotrim.ru/hls3/fasttv06/playlist_1.m3u8
+#EXTINF:-1 group-title="Прочее",100% Горького [OK]
+https://stream.smotrim.ru/hls/fasttv07/playlist_1.m3u8
+#EXTINF:-1 group-title="Прочее",100% К одному [OK]
+https://stream.smotrim.ru/hls3/fasttv08/playlist_1.m3u8
+#EXTINF:-1 group-title="Прочее",100% Ток-шоу [OK]
+https://stream.smotrim.ru/hls3/fasttv09/playlist_1.m3u8
+#EXTINF:-1 group-title="Прочее",Disney [OK]
+https://kinowalk.hopto.org/kanaldisneyonline_live
+#EXTINF:-1 group-title="Прочее",JTX [OK]
+https://kinowalk.hopto.org/jtxonline_live
+#EXTINF:-1 group-title="Прочее",FoxKids [OK]
+https://kinowalk.hopto.org/foxkids_remastered_live
+#EXTINF:-1 group-title="Прочее",Мультфильмы VHS [OK]
+https://kinowalk.hopto.org/myvhs_live
+#EXTINF:-1 group-title="Прочее",grislytoe [OK]
+https://kinowalk.hopto.org/grislytoe_live
+#EXTINF:-1 group-title="Прочее",ВсеТВ [OK]
+https://kinowalk.hopto.org/maldrvsetv_live
+#EXTINF:-1 group-title="Прочее",Kinowalk [OK]
+https://kinowalk.hopto.org/kinowalk_live
+#EXTINF:-1 group-title="Прочее",Legion [OK]
+https://kinowalk.hopto.org/legion-tv_live
+#EXTINF:-1 group-title="Прочее",Video_Prokat [OK]
+https://kinowalk.hopto.org/video_prokat_live
+#EXTINF:-1 group-title="Прочее",MovieToper [OK]
+https://kinowalk.hopto.org/movietoper_live
+#EXTINF:-1 group-title="Прочее",TimeToHorror [OK]
+https://kinowalk.hopto.org/timetohorror_live
+#EXTINF:-1 group-title="Прочее",TimeToMovie [OK]
+https://kinowalk.hopto.org/timetomovie_live
+#EXTINF:-1 group-title="Прочее",Blockbusters Time [OK]
+https://kinowalk.hopto.org/blockbusterstime_live
+#EXTINF:-1 group-title="Прочее",Kinolampa [OK]
+https://kinowalk.hopto.org/kinolampa_live
+#EXTINF:-1 group-title="Прочее",VideoArsenal [OK]
+https://kinowalk.hopto.org/videoarsenal_live
+#EXTINF:-1 group-title="Прочее",Kino Jam [OK]
+https://kinowalk.hopto.org/kinojam_live
+#EXTINF:-1 group-title="Прочее",Scripach [OK]
+https://kinowalk.hopto.org/scripachtv_live
+#EXTINF:-1 group-title="Прочее",SeleCaoTV [OK]
+https://kinowalk.hopto.org/selecaotv_live
+#EXTINF:-1 group-title="Прочее",SeleCaoTV1 [OK]
+https://kinowalk.hopto.org/selecaotv1_live
+#EXTINF:-1 group-title="Прочее",SerialTV [OK]
+https://kinowalk.hopto.org/serialtv_live
+#EXTINF:-1 group-title="Прочее",Serial4u [OK]
+https://kinowalk.hopto.org/serial4u_live
+#EXTINF:-1 group-title="Прочее",Alex.Films [OK]
+https://kinowalk.hopto.org/alex.films_live
+#EXTINF:-1 group-title="Прочее",Первый ряд [OK]
+https://kinowalk.hopto.org/perviryad_live
+#EXTINF:-1 group-title="Прочее",Baragozz [OK]
+https://kinowalk.hopto.org/baragozz_tv_live
+#EXTINF:-1 group-title="Прочее",Мы из 90-х [OK]
+https://kinowalk.hopto.org/miiz90x_live
+#EXTINF:-1 group-title="Прочее",Aisman [OK]
+https://kinowalk.hopto.org/aisman_live
+#EXTINF:-0 group-title="Прочее",VHS Forever [OK]
+https://kinowalk.hopto.org/vhs-forever_live
+#EXTINF:-0 group-title="Прочее",LampoTV [OK]
+https://kinowalk.hopto.org/lampotv_live
+#EXTINF:-1 group-title="Прочее",Video Channel [OK]
+https://kinowalk.hopto.org/video_channel_live
+#EXTINF:-0 group-title="Прочее",swat2k [OK]
+https://kinowalk.hopto.org/swat2k_live
+#EXTINF:-0 group-title="Прочее",Wfliq [OK]
+https://kinowalk.hopto.org/wfliq_live
+#EXTINF:-1 group-title="Прочее",Комедии [OK]
+https://kinowalk.hopto.org/cmexye4ku_live
+#EXTINF:-1 group-title="Прочее",Эквилибриум [FLAKY]
+https://kinowalk.hopto.org/equilibrium_live
+#EXTINF:-1 group-title="Прочее",ChowAmigo [OK]
+https://kinowalk.hopto.org/chowamigo_live
+#EXTINF:-1 group-title="Прочее",TopMoment [OK]
+https://kinowalk.hopto.org/topmoment_live
+#EXTINF:-1 group-title="Прочее",TopMoment Live [OK]
+https://kinowalk.hopto.org/topmomentlive_live
+#EXTINF:-1 group-title="Прочее",Назад в СССР [OK]
+https://kinowalk.hopto.org/backtotheussr_live
+#EXTINF:-1 group-title="Прочее",VHS кино [OK]
+https://kinowalk.hopto.org/and7610_live
+#EXTINF:-1 group-title="Прочее",Cinema Time [OK]
+https://kinowalk.hopto.org/cinematime_live
+#EXTINF:-1 group-title="Прочее",IGROComp [OK]
+https://kinowalk.hopto.org/igrocomp_live
+#EXTINF:-1 group-title="Прочее",Kycman [FLAKY]
+https://kinowalk.hopto.org/kycman_live
+#EXTINF:-1 group-title="Прочее",dj Zour [OK]
+https://kinowalk.hopto.org/zsmedia_live
+#EXTINF:-1 group-title="Прочее",Priest_kod [OK]
+https://kinowalk.hopto.org/priest_kod_live
+#EXTINF:-1 group-title="Прочее",KinoMix 1 [OK]
+https://kinowalk.hopto.org/yurich_kinomix_live
+#EXTINF:-1 group-title="Прочее",KinoMix 2 [OK]
+https://kinowalk.hopto.org/dak3767_live
+#EXTINF:-1 group-title="Прочее",Тоха Киноман [OK]
+https://kinowalk.hopto.org/kinomania_stream_live
+#EXTINF:-1 group-title="Прочее",Тоха Стрим [OK]
+https://kinowalk.hopto.org/toxa_stream_live
+#EXTINF:-1 group-title="Прочее",Осторожно Модерн [OK]
+https://kinowalk.hopto.org/ostorozhnomodern2_live
+#EXTINF:-1 group-title="Прочее",У края бездны [OK]
+https://kinowalk.hopto.org/ddator_live
+#EXTINF:-1 group-title="Прочее",FRXNKL1N [OK]
+https://kinowalk.hopto.org/frxnkl1n_live
+#EXTINF:-1 group-title="Прочее",Кладовая Фильмов [OK]
+https://kinowalk.hopto.org/skladfilm_live
+#EXTINF:-1 group-title="Прочее",RE_BOOT [OK]
+https://kinowalk.hopto.org/re_boot_live
+#EXTINF:-1 group-title="Прочее",1st_witch [OK]
+https://kinowalk.hopto.org/witch_live
+#EXTINF:-1 group-title="Прочее",Мир Ехо [OK]
+https://kinowalk.hopto.org/mirdobro_live
+#EXTINF:-1 group-title="Прочее",Эра VHS [OK]
+https://kinowalk.hopto.org/vhs90s_live
+#EXTINF:-1 group-title="Прочее",АPRICUS [OK]
+https://kinowalk.hopto.org/apricus_live
+#EXTINF:-1 group-title="Прочее",Видеокассета [OK]
+https://kinowalk.hopto.org/vhs90e_live
+#EXTINF:-1 group-title="Прочее",Фильмоскоп [OK]
+https://kinowalk.hopto.org/filmscope_live
+#EXTINF:-1 group-title="Прочее",Kira_freak [OK]
+https://kinowalk.hopto.org/kirafreak_live
+#EXTINF:-1 group-title="Прочее",Фильмы и сериалы [OK]
+https://kinowalk.hopto.org/id582512126_live
+#EXTINF:-1 group-title="Прочее",Romeo [OK]
+https://kinowalk.hopto.org/romeovideo_live
+#EXTINF:-1 group-title="Прочее",BOH [OK]
+https://kinowalk.hopto.org/boh_music_live
+#EXTINF:-1 group-title="Прочее",LifeZ [OK]
+https://kinowalk.hopto.org/zhekos_live
+#EXTINF:-1 group-title="Прочее",МилаШ [OK]
+https://kinowalk.hopto.org/milah_live
+#EXTINF:-1 group-title="Прочее",NeoVision [OK]
+https://kinowalk.hopto.org/neovisiontv_live
+#EXTINF:-1 group-title="Прочее",Tyty [OK]
+https://kinowalk.hopto.org/tytytv_live
+#EXTINF:-1 group-title="Прочее",FilmsSerialsEveryDay [OK]
+https://kinowalk.hopto.org/filmsserialseveryday_live
+#EXTINF:-1 group-title="Прочее",VHS Store [OK]
+https://kinowalk.hopto.org/channel36774366_live
+#EXTINF:-1 group-title="Прочее",Паранормальный архив [OK]
+https://kinowalk.hopto.org/paranormal404_live
+#EXTINF:-1 group-title="Прочее",Все в одном [OK]
+https://kinowalk.hopto.org/vb-all-in-one_live
+#EXTINF:-1 group-title="Прочее",Кино 1 International [OK]
+https://kino-1.catcast.tv/content/38617/index.m3u8
+#EXTINF:-1 group-title="Прочее",Детское кино [OK]
+https://kino-1.catcast.tv/content/40427/index.m3u8
+#EXTINF:-1 group-title="Прочее",КиноАзия [FLAKY]
+https://cityeden.catcast.tv/content/34393/index.m3u8
+#EXTINF:-1 group-title="Прочее",КиноКлассика [FLAKY]
+https://cityeden.catcast.tv/content/34185/index.m3u8
+#EXTINF:-1 group-title="Прочее",КиноМистика [FLAKY]
+https://cityeden.catcast.tv/content/40783/index.m3u8
+#EXTINF:-1 group-title="Прочее",КиноЭкшен [FLAKY]
+https://cityeden.catcast.tv/content/41333/index.m3u8
+#EXTINF:-1 group-title="Прочее",КиноАрт [FLAKY]
+https://cityeden.catcast.tv/content/38398/index.m3u8
+#EXTINF:-1 group-title="Прочее",КиноДетектив [FLAKY]
+https://cityeden.catcast.tv/content/41327/index.m3u8
+#EXTINF:-1 group-title="Прочее",КиноДок [FLAKY]
+https://cityeden.catcast.tv/content/38354/index.m3u8
+#EXTINF:-1 group-title="Прочее",КиноДрама [FLAKY]
+https://cityeden.catcast.tv/content/45269/index.m3u8
+#EXTINF:-1 group-title="Прочее",КиноФантастика [FLAKY]
+https://cityeden.catcast.tv/content/45268/index.m3u8
+#EXTINF:-1 group-title="Прочее",МедЗдрав [FLAKY]
+https://cityeden.catcast.tv/content/47519/index.m3u8
+#EXTINF:-1 group-title="Прочее",ТелеНовелла [FLAKY]
+https://cityeden.catcast.tv/content/46209/index.m3u8
+#EXTINF:-1 group-title="Прочее",Андийцы [OK]
+https://v2.catcast.tv/content/34114/index.m3u8
+#EXTINF:-1 group-title="Прочее",Союз [Geo]
+http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",МузСоюз [Geo]
+http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Бог Благ [OK]
+https://glorystarplus.tv/BogBlagTV/index.m3u8
+#EXTINF:-1 group-title="Прочее",Life TV [OK]
+http://lifetv.bitflip.ee/live/stream1_1/index.m3u8
+#EXTINF:-1 group-title="Прочее",Благая Весть [OK]
+http://bv.mediacdn.ru/cdn/blagvest/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",ТБН [OK]
+https://5d23269b3ec0c.streamlock.net/WEB_TBN/TBN.stream/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Беларусь 1 | Беларусь [Geo]
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1/index.m3u8
+#EXTINF:-1 group-title="Прочее",Беларусь 2 | Беларусь [Geo]
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus2/index.m3u8
+#EXTINF:-1 group-title="Прочее",Беларусь 3 | Беларусь [Geo]
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3/index.m3u8
+#EXTINF:-1 group-title="Прочее",Беларусь 4 | Беларусь [OK]
+http://46.56.85.151:8080/0.m3u8
+#EXTINF:-1 group-title="Прочее",Беларусь 5 | Беларусь [Geo]
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5/index.m3u8
+#EXTINF:-1 group-title="Прочее",Беларусь 24 | Беларусь [Geo]
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24/index.m3u8
+#EXTINF:-1 group-title="Прочее",Первый информационный | Беларусь [Geo]
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/index.m3u8
+#EXTINF:-1 group-title="Прочее",Белгород 24 | Белгородская область [Geo]
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R02_BELGOROD24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Мир Белогорья | Белгородская область [Geo]
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_MIR_BLG/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Известия Приосколья | Белгородская область [OK]
+https://tvbelgorod.ru:90/izvestiya/index.m3u8
+#EXTINF:-1 group-title="Прочее",РТВ | Раменск [OK]
+https://e10-ll.facecast.net/rtv/index.m3u8
+#EXTINF:-1 group-title="Прочее",10 канал | Новокузнецк [Geo]
+https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_DESYATKA/variant.m3u8
+#EXTINF:-1 group-title="Прочее",12 канал | Омск [Geo]
+https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Обком | Омск [OK]
+https://www.omsk-kprf.ru/hls/stream.m3u8
+#EXTINF:-1 group-title="Прочее",Омск ТВ | Омск [Geo]
+http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_OMSKTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Продвижение | Омск [Geo]
+http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_PRODVIZHENIE/variant.m3u8
+#EXTINF:-1 group-title="Прочее",31 канал | Челябинск [Geo]
+http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_31TVK_CHEL/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ОТВ | Челябинск [Geo]
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_CHEL/variant.m3u8
+#EXTINF:-1 group-title="Прочее",УРАЛ1 | Челябинск [Geo]
+http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_URAL1/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ТВ-ИН | Челябинск [Geo]
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_TVIN_MAGN/variant.m3u8
+#EXTINF:-1 group-title="Прочее",7 канал | Красноярск [Geo]
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R13_OTT_SIB_KRSK_RENTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",8 канал | Красноярск [Geo]
+http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R02_OTT_SIB_KRSK_8CHANNEL/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ТВК | Красноярск [Geo]
+http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_KRSK_TVK24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Прима | Красноярск [Geo]
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R11_STS/variant.m3u8
+#EXTINF:-1 group-title="Прочее",TV Губерния | Воронеж [Geo]
+https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_TVGUBERNIYA/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Известия | Воронеж [Geo]
+https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_IZVESTIYA/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ВТК 41 Аргуст | Воронеж [Geo]
+https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_ARGUS/variant.m3u8
+#EXTINF:-1 group-title="Прочее",АСТВ | Сахалинская область [Geo]
+https://s14553.cdn.ngenix.net/hls/CH_R65_OTT_DV_SLIN_ACTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ОТВ | Сахалинская область [Geo]
+https://s14553.cdn.ngenix.net/hls/CH_R65_OTT_DV_SLIN_OTV_SLIN/variant.m3u8
+#EXTINF:-1 group-title="Прочее",АТВ | Ставрополь [Geo]
+http://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R01_ATV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Кавказ 24 | Ставрополь [Geo]
+https://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_STAVR_KAVKAZ24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Аист | Иркутская область [Geo]
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_AIST/variant.m3u8
+#EXTINF:-1 group-title="Прочее",НТС | Иркутская область [Geo]
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_RENTVIRK/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Актис | Иркутская область [Geo]
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_AKTIS/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ТСТ | Иркутская область [Geo]
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R04_TST/variant.m3u8
+#EXTINF:-1 group-title="Прочее",АОТВ | Амурская область [Geo]
+https://s84942.cdn.ngenix.net/hls/CH_R28_AOT/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Город 24 | Амурская область [Geo]
+https://s84942.cdn.ngenix.net/hls/CH_R28_GOROD24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Арктик | Мурманск [Geo]
+https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R03_ARCTIC/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ТВ-21+ | Мурманск [Geo]
+https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R01_TV21PLUS/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Архыз 24 | Карачаево-Черкесия [Geo]
+https://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R03_ARKHIZ241/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Архыз 24 Light | Карачаево-Черкесия [Geo]
+http://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R03_OTT_STH_CHERKS_ARKHIZ24LITE/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Astrakhan.RU | Астрахань [OK]
+https://streaming.astrakhan.ru/astrakhanrulivehd/index.m3u8
+#EXTINF:-1 group-title="Прочее",Astrakhan.RU Sport | Астрахань [OK]
+https://streaming.astrakhan.ru/astrakhanrusporthd/index.m3u8
+#EXTINF:-1 group-title="Прочее",Астрахань 24 | Астрахань [Geo]
+https://rt-sth-astrh-htlive.cdn.ngenix.net/hls/CH_R01_ASTRAKHAN24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Культ Медиа | Астрахань [OK]
+https://streaming.astrakhan.ru/telplushd/index.m3u8
+#EXTINF:-1 group-title="Прочее",Продвижение | Астрахань [Geo]
+https://rt-sth-astrh-htlive.cdn.ngenix.net/hls/CH_R03_PRO_ASTRAKHAN/variant.m3u8
+#EXTINF:-1 group-title="Прочее",БСТ 24 | Братск [Geo]
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_TNT_BR/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Башкортостан 24 | Башкортостан [Geo]
+https://s45177.cdn.ngenix.net/hls/CH_R02_BASHKORTOSTAN24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Арис 24 | Башкортостан [OK]
+https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=92J55630qJZPz9iiIJZpVw&e=2076071194&scheme=https
+#EXTINF:-1 group-title="Прочее",БСТ | Башкортостан [OK]
+https://bsttv.bonus-tv.ru/cdn/bst/index.m3u8
+#EXTINF:-1 group-title="Прочее",Салям | Башкортостан [Geo]
+https://s45177.cdn.ngenix.net/hls/CH_R02_SALYAM/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Тамыр | Башкортостан [Geo]
+https://s45177.cdn.ngenix.net/hls/CH_R03_TAMYRTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Туган Тел | Башкортостан [Geo]
+https://s45177.cdn.ngenix.net/hls/CH_R01_TUGANTEL/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Next | Башкортостан [Geo]
+https://s45177.cdn.ngenix.net/hls/CH_R01_NEXTTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Вся Уфа | Башкортостан [OK]
+https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=eKlI_aa8PX3A-krCbqLsRA&e=2070623504&scheme=https
+#EXTINF:-1 group-title="Прочее",Учалы | Башкортостан [Geo]
+https://s45177.cdn.ngenix.net/hls/CH_R02_UCHALYTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Брянская Губерния | Брянск [Geo]
+https://rt-ct-bryansk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_BRYANSK_BRGRUBER/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Ветта 24 | Пермь [Geo]
+https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R01_OTT_VETTA24_PERM/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Свое | Пермь [Geo]
+https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SVOETV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Рифей | Пермь [Geo]
+https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R02_OTT_RENTV_REFEY_PERM/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Волга | Нижний Новгород [Geo]
+https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R03_VOLGA/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Волга 24 | Нижний Новгород [Geo]
+https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R04_VREMYAN/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Нижний новгород 24 | Нижний Новгород [Geo]
+https://live-vestinn.cdnvideo.ru/vestinn/nn24/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Волгоград 1 | Волгоградская область [Geo]
+https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R06_OTT_STH_VGRAD_VOLGOGRAD1/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Волгоград 24 | Волгоградская область [Geo]
+https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_VGRAD_VOLGOGRAD24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Первый Волгоградский | Волгоградская область [Geo]
+https://hls-volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Волжский+ | Волгоградская область [OK]
+http://flussonic.powernet.com.ru:8080/volplus/index.fmp4.m3u8
+#EXTINF:-1 group-title="Прочее",Восток 24 | Владивосток [Geo]
+https://s91030.cdn.ngenix.net/hls/CH_R01_VOSTOK24_OTT/variant.m3u8
+#EXTINF:-1 group-title="Прочее",8 канал | Владивосток [Geo]
+https://s91030.cdn.ngenix.net/hls/CH_R01_OTT8KANAL/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Губерния | Хабаровский край [Geo]
+https://s97982.cdn.ngenix.net/hls/CH_R27_GUBERNYA/variant.m3u8
+#EXTINF:-1 group-title="Прочее",6 ТВ | Хабаровский край [Geo]
+https://s97982.cdn.ngenix.net/hls/CH_R27_6TV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",РГВК | Дагестан [Geo]
+https://rt-sth-mahachk-htlive.cdn.ngenix.net/hls/CH_R01_DAGESTAN/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Среда | Дагестан [OK]
+https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=-O-Abonlwf-bYzT5hrypYg&e=2070623505&scheme=https
+#EXTINF:-1 group-title="Прочее",Девятка | Киров [Geo]
+https://rt-vlg-kirov-htlive.cdn.ngenix.net/hls/CH_R02_9TV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Первый городской | Киров [Geo]
+http://rt-vlg-kirov-htlive.cdn.ngenix.net/hls/CH_R03_PERVYGORODSKOY/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Дон 24 | Ростов-на-Дону [Geo]
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R02_DON24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Первый Ростовский | Ростов-на-Дону [FLAKY]
+https://rost.mediacdn.ru/cdn/rostov1/index.m3u8
+#EXTINF:-1 group-title="Прочее",Евразия | Орск [Geo]
+https://rt-vlg-orb-htlive.cdn.ngenix.net/hls/CH_R02_EVRAZIY/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Ивановское общественное телевидение | Иваново [Geo]
+https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R02_IOT/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Барс | Иваново [Geo]
+https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R01_BARS/variant.m3u8
+#EXTINF:-1 group-title="Прочее",1 КБР | Нальчик [Geo]
+https://rt-sth-nalch-htlive.cdn.ngenix.net/hls/CH_R01_KBR/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Камчатка 1 | Камчатский край [Geo]
+https://s14131.cdn.ngenix.net/hls/CH_R41_KAMCHATKA/variant.m3u8
+#EXTINF:-1 group-title="Прочее",41 Регион | Камчатский край [Geo]
+https://s14131.cdn.ngenix.net/hls/CH_R02_41REG_OTT/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Каскад | Калининград [Geo]
+https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R01_KASKAD/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Катунь 24 | Алтайский край [Geo]
+https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_KATUN24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Колыма Плюс | Магаданская область [Geo]
+https://s20441.cdn.ngenix.net/hls/CH_R49_OTT_DV_MGDN_KOLYMA/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Кубань 24 | Краснодарский край [Geo]
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",РБК | Краснодарский край [Geo]
+http://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R06_OTT_STH_KRDAR_RBC-KRD/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Сочи 24 | Краснодарский край [Geo]
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_MAKS241/variant.m3u8
+#EXTINF:-1 group-title="Прочее",GLN 24 | Краснодарский край [OK]
+https://serv25.vintera.tv/gelendzhik/stream_1/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Лен ТВ 24 | Ленинградская область [Geo]
+https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_LENTVSD/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ВОТ | Липецкая область [Geo]
+https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_VOTTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Липецкое время 24 | Липецкая область [Geo]
+https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R02_LVREM/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Липецк 24 | Липецкая область [OK]
+https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=PxMZcpt76COiPH4EwWL3hw&e=2070623508&scheme=https
+#EXTINF:-1 group-title="Прочее",МЭТР | Марий Эл [Geo]
+http://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R03_METR/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Мамонт | Якутия [Geo]
+https://s34351.cdn.ngenix.net/hls/CH_R14_MAMONT/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Якутия 24 | Якутия [Geo]
+https://s34351.cdn.ngenix.net/hls/CH_R14_YKT/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Алмазный край | Якутия [Geo]
+https://s34351.cdn.ngenix.net/hls/CH_R14_ALMAZNYJKRAJHD/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ННТВ | Нижегородская область [Geo]
+https://live-nntv2.cdnvideo.ru/nntv2/cfd99gu0ai_nntv_tv/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",К16 Саров | Нижегородская область [OK]
+https://serv25.vintera.tv/test/k16/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Саров 24 | Нижегородская область [OK]
+https://serv30.vintera.tv/sarov/sarov_stream/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Дзержинск | Нижегородская область [Geo]
+https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R01_DZERZHINSK/variant.m3u8
+#EXTINF:-1 group-title="Прочее",НТМ | Мордовия [Geo]
+https://rt-vlg-srnk-htlive.cdn.ngenix.net/hls/CH_R01_NTM/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Мордовия 24 | Мордовия [Geo]
+https://live-mordovia24.cdnvideo.ru/mordovia24/streamtr/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Ника | Калужская область [Geo]
+https://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R01_NIKA/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Новгородское областное телевидение | Новгородская область [Geo]
+http://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Новый век | Тамбов [Geo]
+https://rt-ct-tamb-htlive.cdn.ngenix.net/hls/CH_R03_NOVIY_VEK/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ОРТ Планета | Оренбург [Geo]
+https://rt-vlg-orb-htlive.cdn.ngenix.net/hls/CH_R03_ORTPLANET/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ОТВ | Свердловская область [Geo]
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_URAL_EKT/variant.m3u8
+#EXTINF:-1 group-title="Прочее",НТС Ирбит | Свердловская область [Geo]
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_IRBITVEST_EKT/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Крик | Свердловская область [Geo]
+https://hls-rictv.cdnvideo.ru/rictv/rictv-srt-stream/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",4 канал | Свердловская область [Geo]
+https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Вектор | Свердловская область [Geo]
+http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_OTT_VEKTOR/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Мы и город | Свердловская область [Geo]
+http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_MIGOR_URAL_KRASN/variant.m3u8
+#EXTINF:-1 group-title="Прочее",РИМ | Свердловская область [Geo]
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_RIM_URAL_KURAL/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Эхо 24 | Свердловская область [OK]
+http://stream.novouralsk-news.ru/echotv24/live.m3u8
+#EXTINF:-1 group-title="Прочее",ПТВ | Свердловская область [OK]
+https://bl.rutube.ru/livestream/59e0373a9aa587e06aeaf9009f86ded1/index.m3u8?s=RqQza13Ro4UeKu7IwmQbHA&e=2070623502&scheme=https
+#EXTINF:-1 group-title="Прочее",Тагил | Свердловская область [Geo]
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_TAGILTV_URAL_TAG/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ОТВ Приморье | Приморский край [Geo]
+https://s91030.cdn.ngenix.net/hls/CH_R25_OTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Телемикс | Приморский край [Geo]
+https://s91030.cdn.ngenix.net/hls/CH_R25_TMX/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ОТС | Новосибирск [Geo]
+https://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_OTS/variant.m3u8
+#EXTINF:-1 group-title="Прочее",НСК 49 | Новосибирск [Geo]
+https://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_49CHANNEL/variant.m3u8
+#EXTINF:-1 group-title="Прочее",8 канал | Новосибирск [Geo]
+http://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_8CHANNEL/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Область 45 | Курганcкая область [Geo]
+https://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R04_OTT_OBLAST45/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Инфо 24 | Курганcкая областьы [Geo]
+https://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SHINFO_URAL_KRG/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Осетия Ирыстон | Владикавказ [Geo]
+https://rt-sth-vkaz-htlive.cdn.ngenix.net/hls/CH_R01_IRISTON/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Панорама | Тверская область [Geo]
+https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_PANORAMATV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Тверской проспект | Тверская область [Geo]
+https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_TVERPROSP/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Первый Тульский | Тульская область [Geo]
+http://rt-ct-tula-htlive.cdn.ngenix.net/hls/CH_R01_PERV_TUL/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Первый Псковский | Псковская область [OK]
+https://live-3.otcnet.ru/pskov/index.m3u8
+#EXTINF:-1 group-title="Прочее",ЯПервый | Ярославская область [Geo]
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_YARL_NTM/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Городской телеканал | Ярославская область [Geo]
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_GTREG/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Р40 | Ярославская область [Geo]
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_RYBINSK40/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Первый областной | Орловская область [Geo]
+https://rt-ct-orl-htlive.cdn.ngenix.net/hls/CH_R01_PERVOBL/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Истоки | Орловская область [Geo]
+https://rt-ct-orl-htlive.cdn.ngenix.net/hls/CH_R01_ISTOKI/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Про жизнь | Кемеровская область [Geo]
+https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_PROJIZN/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Кузбасс Первый | Кемеровская область [Geo]
+https://rt-sib-kem-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_KEM_GTRK/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ЗРТК | Забайкальский край [Geo]
+https://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_RTKZAB/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Регион 29 | Архангельск [Geo]
+https://rt-nw-arkh-htlive.cdn.ngenix.net/hls/CH_R02_PRAVDASEVERA/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Русский Север | Вологодская область [Geo]
+https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_TV7/variant.m3u8
+#EXTINF:-1 group-title="Прочее",12 канал | Вологодская область [Geo]
+https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Русь | Кострома [Geo]
+https://rt-ct-kostroma-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_KOSTROMA_RUS/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Самара 24 | Самарская область [Geo]
+https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R03_SAMARA24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Самара ГИС | Самарская область [Geo]
+https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R02_SAMARAGIS/variant.m3u8
+#EXTINF:-1 group-title="Прочее",450 Губерния | Самарская область [Geo]
+https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R02_GUBERNIA/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Тольятти 24 | Самарская область [Geo]
+https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R01_TOLYTTI24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",КТВ Луч | Самарская область [Geo]
+https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R01_KTVLUCH/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Сампо | Карелия [Geo]
+http://rt-nw-pzav-htlive.cdn.ngenix.net/hls/CH_R01_SAMPOTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Саратов 24 | Саратовская область [Geo]
+https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R01_SARATOV24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ТВ7 | Хакасия [Geo]
+https://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_TV7/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Абакан 24 | Хакасия [OK]
+https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=lbRb3zr0EFJczX70hVvgfw&e=2070623508&scheme=https
+#EXTINF:-1 group-title="Прочее",РТС | Хакасия [Geo]
+https://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_RTS/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Вариант | Владимирская область [Geo]
+https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R01_VARIANT_V/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Губерния 33 | Владимирская область [Geo]
+https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R02_GUBERNIA33/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ТКР | Рязань [Geo]
+https://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R01_TKP/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Город | Рязань [Geo]
+https://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R02_GOROD/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ТНР24 | Нижневартовск [Geo]
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TNR24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Самотлор | Нижневартовск [Geo]
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_SAMOTLOR/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Такт 24 | Курская область [Geo]
+https://rt-ct-kursk-htlive.cdn.ngenix.net/hls/CH_R01_TAKT/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Сейм | Курская область [Geo]
+https://rt-ct-kursk-htlive.cdn.ngenix.net/hls/CH_R01_SEIM/variant.m3u8
+#EXTINF:-1 group-title="Прочее",С1 | Сургут [Geo]
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_C1_URAL_SUR/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Сургут 24 | Сургут [Geo]
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SURGUT24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",С86 | Сургут [Geo]
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TELEKANAL86/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Югра Тревел | Сургут [Geo]
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_UGRA_TRAVEL/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Югра | ХМАО-Югра [Geo]
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_UGRA_URAL_SUR/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Наши города | ХМАО-Югра [Geo]
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_NGOR_URAL_SUR/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Новое время | ХМАО-Югра [Geo]
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_RADUZNYI/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Юганск | ХМАО-Югра [Geo]
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_YUGANSK/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Тивиком | Бурятия [Geo]
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_TIVICOM/variant.m3u8
+#EXTINF:-1 group-title="Прочее",АТВ | Бурятия [Geo]
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_ATVMEDIA/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Аригус | Бурятия [Geo]
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_ARIGUS/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Буряад | Бурятия [Geo]
+http://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R02_BURYAAD/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Томское время | Томская область [Geo]
+https://rt-sib-tomsk-htlive.cdn.ngenix.net/hls/CH_R01_TOMSKVREMIA/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Тува 24 | Тыва [Geo]
+http://s93498.cdn.ngenix.net/hls/CH_R01_TUVA24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Тюменское время | Тюмень [Geo]
+https://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TUMVR_URAL_TUM/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Тобольское время | Тюмень [Geo]
+http://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TOBOLSKOEVREMYA/variant.m3u8
+#EXTINF:-1 group-title="Прочее",TVоя | Тюмень [Geo]
+http://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TVOYATUMEN/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Моя Удмуртия | Удмуртская Республика [Geo]
+http://rt-vlg-izhsk-htlive.cdn.ngenix.net/hls/CH_R03_MYUDMURTIA/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Жизнь Глазова | Удмуртская Республика [OK]
+https://yellow.garant.tv/glazov24/stream.m3u8
+#EXTINF:-1 group-title="Прочее",Репортер 73 | Ульяновск [Geo]
+https://rt-vlg-ul-htlive.cdn.ngenix.net/hls/CH_R03_REP73/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ДимГрад 24 | Ульяновск [OK]
+https://live-3.otcnet.ru/dimgrad/index.m3u8
+#EXTINF:-1 group-title="Прочее",НТК | Калмыкия [Geo]
+https://rt-sth-elista-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_ELISTA_HAMDAN/variant.m3u8
+#EXTINF:-1 group-title="Прочее",41 | Щелково [OK]
+http://stream0.tv41.ru/index.m3u8
+#EXTINF:-1 group-title="Прочее",Экспресс | Пенза [Geo]
+https://rt-vlg-penza-htlive.cdn.ngenix.net/hls/CH_R01_EXPRESS/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Наш дом | Пенза [OK]
+http://85.234.33.63/stream/c11.m3u8
+#EXTINF:-1 group-title="Прочее",11 канал | Пенза [Geo]
+https://rt-vlg-penza-htlive.cdn.ngenix.net/hls/CH_R03_NASHDOM/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Эфир | Татарстан [Geo]
+http://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_EFIR/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ТНВ | Татарстан [Geo]
+https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_TNVT/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Татарстан 24 [Geo]
+https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R02_EFIR24/variant.m3u8
+#EXTINF:-1 group-title="Прочее",TMTV | Татарстан [Geo]
+https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R03_TMTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",ЮТВ | Чувашия [Geo]
+https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_UTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Чаваш ЕН | Чувашия [Geo]
+https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_NATIONALTV/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Юрган | Коми [Geo]
+https://rt-nw-komi-htlive.cdn.ngenix.net/hls/CH_R01_YURGAN/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Ямал | Ямало-Ненецкий АО [Geo]
+https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_YAMREG_URAL_YNF/variant.m3u8
+#EXTINF:-1 group-title="Прочее",МТРК | Казахстан [OK]
+https://tvcdn01.oktv.kz/tv/mtrk/index.m3u8
+#EXTINF:-1 group-title="Прочее",Qazaqstan | Казахстан [OK]
+https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Новое | Казахстан [OK]
+https://serv25.vintera.tv/novoetv/nov_tv/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Грозный | Чеченская республика [OK]
+https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/1.m3u8
+#EXTINF:-1 group-title="Прочее",ОшТВ | Кыргызстан [OK]
+http://212.42.117.34:8080/hls/OshTV.m3u8
+#EXTINF:-1 group-title="Прочее",Аист | Орехово-Зуево [OK]
+http://141.101.205.134:8080/hls/tvaist.m3u8
+#EXTINF:-1 tvg-id="Surgut24.ru@SD" tvg-logo="https://i.imgur.com/OxvqXMt.png" group-title="Прочее",Surgut 24 [OK]
+https://sitv.ru/vgtrk/stv.m3u8
+#EXTINF:-1 tvg-id="TeleDom.ru@SD" tvg-logo="https://i.imgur.com/071JRrb.png" group-title="Прочее",TeleDom [OK]
+https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
+#EXTINF:-1 tvg-id="TVRUS.de@SD" tvg-logo="https://i.imgur.com/2mJKi7g.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Прочее",TVRUS [OK]
+http://213.91.179.28:8000/play/a082
+#EXTINF:-1 tvg-id="Volga.ru@SD" tvg-logo="https://i.imgur.com/xHs1pr1.png" group-title="Прочее",Volga [Geo]
+http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",RTG [OK]
+http://178.124.153.123:44400/rtg
+#EXTINF:-1 group-title="Прочее" audio-track="rus",TVM Channel [OK]
+http://cdn-01.bonus-tv.ru/tvm_edge/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="domashny-pl7" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Домашний +7 (Архив) [Geo]
+http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="kaleydoskop-tv" audio-track="rus",Калейдоскоп ТВ [OK]
+http://cdn-01.bonus-tv.ru/Kaleidoskop_edge/index.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",НТВ-Право [Geo]
+http://cdn.ntv.ru/th_pravo/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",НТВ-Стиль [Geo]
+http://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Поехали! [Geo]
+http://fs.uplink.kz/poehali/tracks-v1a1/mono.ts.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Пятница! [OK]
+http://31.131.141.195:8000/play/2060/index.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="piatnica" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Пятница! (Архив) [Geo]
+http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Россия Культура [OK]
+http://flussonic.mkpnet.ru/tv-111deaa2142146ee/video.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="kultura-pl7" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Россия Культура +7 (Архив) [Geo]
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="sts-pl7" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",СТС +7 (Архив) [Geo]
+http://zabava-htlive.cdn.ngenix.net/hls/CH_STS_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",СТС Int. [OK]
+http://178.134.1.158:8081/CTC/index.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="sts-love-pl7" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",СТС Love +7 (Архив) [Geo]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Суббота! [OK]
+http://flussonic.mkpnet.ru/tv-2e0a7cc949958b60/video.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Т24 [Geo]
+https://fs.uplink.kz/tehno_24/mono.m3u8?token=onlinetv2
+#EXTINF:-1 group-title="Прочее" tvg-id="tv3-ru-pl7" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТВ3 +7 (Архив) [Geo]
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="tnt-pl7" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТНТ +7 (Архив) [Geo]
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="tnt4-pl7" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",ТНТ4 +7 (Архив) [Geo]
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="che" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Че! (Архив) [Geo]
+http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="che-pl7" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Че! +7 (Архив) [Geo]
+http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Ю ТВ [OK]
+http://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="yu" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Ю ТВ (Архив) [Geo]
+http://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="yu-pl7" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Ю ТВ +7 (Архив) [Geo]
+http://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="360-podmoskovie" audio-track="rus",360° [Geo]
+http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/tracks-v3a1/mono.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Big Planet [Geo]
+https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv2
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Nano [OK]
+http://178.134.1.158:8081/nano/index.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Univer [OK]
+http://cdn.universmotri.ru/live/mq.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Zooпарк [OK]
+http://178.134.1.158:8081/zoopark/index.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="ege-tv" audio-track="rus",ЕГЭ ТВ [OK]
+http://tv.streams.baikal-telecom.net:8080/RT_DOC/index.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="zdorovoe-tv" audio-track="rus",Здоровое ТВ [OK]
+http://flussonic.mkpnet.ru/tv-92fa9d648cab0f3f/video.m3u8
+#EXTINF:-1 group-title="Прочее" tvg-id="kongresstv" audio-track="rus",Конгресс ТВ [OK]
+https://stitch.teletarget.ru/api/v1/hls/504/135/index.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",РЖД ТВ [Geo]
+http://hls-tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Тайны Галактики [OK]
+https://livestream.galaxytv.ug/jikonkone/chunklist_w518448902.m3u8
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Терра Инкогнита [OK]
+http://178.124.153.123:44400/terra
+#EXTINF:-1 group-title="Прочее" audio-track="rus",Успех [OK]
+https://flussonic.mkpnet.ru/tv-324fe9acc597fbc1/video.m3u8
+#EXTINF:-1 group-title="Прочее",Россия 24 (+2) [OK]
+http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_2.m3u8
+#EXTINF:-1 group-title="Прочее",Россия 24 (+3) [OK]
+http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_3.m3u8
+#EXTINF:-1 group-title="Прочее",Россия 24 (+6) [OK]
+http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_6.m3u8
+#EXTINF:-1 group-title="Прочее",Первый канал (-1) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_1TV-1.m3u8
+#EXTINF:-1 group-title="Прочее",Первый канал (+2) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_1TV_2.m3u8
+#EXTINF:-1 group-title="Прочее",Первый канал (+4) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_1TV_4.m3u8
+#EXTINF:-1 group-title="Прочее",Первый канал (+6) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_1TV_6.m3u8
+#EXTINF:-1 group-title="Прочее",Первый канал (+7) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_1TV_7.m3u8
+#EXTINF:-1 group-title="Прочее",Первый канал (+8) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_1TV_8.m3u8
+#EXTINF:-1 group-title="Прочее",Первый канал (+9) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_1TV_9.m3u8
+#EXTINF:-1 group-title="Прочее",Россия 1 (+2) [OK]
+http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1_2.m3u8
+#EXTINF:-1 group-title="Прочее",Россия 1 (+4) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_RUSSIA1_4.m3u8
+#EXTINF:-1 group-title="Прочее",Россия 1 (+6) [OK]
+http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1_6.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.epg.one/img/7989.png" group-title="Прочее",Россия 1 (+7) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_RUSSIA1_7.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.epg.one/img/3003.png" group-title="Прочее",Россия 1 (+8) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_RUSSIA1_8.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.epg.one/img/711.png" group-title="Прочее",Россия 1 (+9) [OK]
+https://live.smotrim.ru/vgtrk/9/russia1-hd/index.m3u8?scheme=https
+#EXTINF:-1 group-title="Прочее",НТВ (+2) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_NTV_2.m3u8
+#EXTINF:-1 group-title="Прочее",НТВ (+4) [OK]
+https://s7.iptv-24.net/1284/index.m3u8
+#EXTINF:-1 group-title="Прочее",AXN Black [PL] [FLAKY]
+http://92.114.85.87:8014/play/a00h/index.m3u8
+#EXTINF:-1 group-title="Прочее",AXN White [PL] [OK]
+http://46.244.99.71:8181/stream/50/index.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/594.png" group-title="Прочее",НТВ (+7) [OK]
+http://dmi3y-tv.online/hls/T2/CH_NTV_7.m3u8
+#EXTINF:-1 group-title="Прочее",Viju TV1000 Русское Кино [OK]
+https://s7.iptv-24.net/1059/index.m3u8
+#EXTINF:-1 group-title="Прочее",[Sc] Terminator [OK]
+http://topfilm.info/3/tarjima_kinolar/terminator_480.mp4
+#EXTINF:-1 group-title="Прочее",Star TV [OK]
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=startv_web
+#EXTINF:-1 group-title="Прочее",Kanal D [OK]
+http://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",FOX TV [OK]
+http://ott.watch/stream/83K27DP6PU/182.m3u8
+#EXTINF:-1 group-title="Прочее",Ayaz TV [OK]
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8
+#EXTINF:-1 group-title="Прочее",Biz Cinema UZ [OK]
+https://s7.iptv-24.net/1213/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Прочее",ZOR TV [OK]
+https://s7.iptv-24.net/1016/index.m3u8?scheme=https
+#EXTINF:-1 group-title="Прочее",Ozbekiston [OK]
+https://s7.iptv-24.net/1001/index.m3u8
+#EXTINF:-1 group-title="Прочее",BOLAJON [OK]
+https://s7.iptv-24.net/1007/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Прочее",TVR International [OK]
+https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Disney channel [OK]
+http://kinowalk.hopto.org/kanaldisneyonline_live
+#EXTINF:-1 group-title="Прочее",HBO 2 [OK]
+http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://iptv.itv.uz/uploads/iptv/channels/2021/10/28//3dac3983d4adc9be46d5e797bbff1b0a-q-500x500.jpeg" group-title="Прочее",Россия 24 International [OK]
+http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_INT.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/12-omsk.png" group-title="Прочее",12 канал (Омск) [OK]
+https://12channel.bonus-tv.ru/cdn/12channel/playlist_sdlow.m3u8
+#EXTINF:-1 group-title="Прочее",8 канал (Красноярск) [OK]
+https://v4.proofix.ru/8tv-russia/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nUSx1jF.png" group-title="Прочее",8 канал ( Новосибирск) [Geo]
+http://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
+#EXTINF:-1 group-title="Прочее",Аист (Иркутск) [Geo]
+http://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_IRK_AIST/variant.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/almazny-kray.png" group-title="Прочее",Алмазный край [OK]
+http://stream.almaz-media.tv:8081/hls/720.m3u8
+#EXTINF:-1 group-title="Прочее",Архыз 24 (Черкесск) [OK]
+http://live.mediacdn.ru/sr1/arhis24/playlist_sdhigh.m3u8
+#EXTINF:-1 group-title="Прочее",БСТ (Челябинск) [OK]
+http://dmi3y-tv.online/hls/region/CH_BST_UFA.m3u8
+#EXTINF:-1 group-title="Прочее",TV Formula [OK]
+http://tv.cdn.xsg.ge/c4635/TVFormula/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Прочее",Rustavi 2 [OK]
+http://cdntv.online/high/kf28bzwndi/1810.m3u8
+#EXTINF:-1 group-title="Прочее",Adjara TV [OK]
+https://raw.githubusercontent.com/fraudiay79/strm/refs/heads/main/platforms/links/ge/adjara.m3u8
+#EXTINF:-1 group-title="Прочее",TRT Cocuk [OK]
+http://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 group-title="Прочее",TRT Arapca [OK]
+http://tv-trtarabi.medya.trt.com.tr/master_1080.m3u8
+#EXTINF:-1 group-title="Прочее",Power TV [OK]
+http://livetv.powerapp.com.tr/powerTV/powerhd.stream_1080p/chunklist.m3u8
+#EXTINF:-1 group-title="Прочее",TRT Muzik [OK]
+http://tv-trtmuzik.medya.trt.com.tr/master_1080.m3u8
+#EXTINF:-1 group-title="Прочее",TRT World [OK]
+http://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Прочее",Power Turk [OK]
+http://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/chunklist.m3u8
+#EXTINF:-1 group-title="Прочее",ARTN TV [OK]
+http://cdntv.online/high/kf28bzwndi/1926.m3u8
+#EXTINF:-1 group-title="Прочее",Kentron [OK]
+http://ott.watch/stream/83K27DP6PU/39.m3u8
+#EXTINF:-1 group-title="Прочее",Armenia TV [OK]
+http://cdntv.online/high/kf28bzwndi/1891.m3u8
+#EXTINF:-1 group-title="Прочее",Звезда (+4) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_ZVEZDA_4.m3u8
+#EXTINF:-1 group-title="Прочее",Пятница! (+2) [OK]
+http://dmitry-tv.ddns.net/hls/T2/CH_FRIDAY_4.m3u8
+#EXTINF:-1 group-title="Прочее",Россия К (+4) [Geo]
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Карусель (+4) [Geo]
+http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее",2x2 (+4) [Geo]
+http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_4/variant.m3u8
+#EXTINF:-1 group-title="Прочее",Пятница! (+4) [OK]
+http://dmi3y-tv.online/hls/T2/CH_FRIDAY_4.m3u8
+#EXTINF:-1 group-title="Прочее",Discovery Channel [OK]
+http://mfe02.cliptv.az/dash/Discovery_Channel_HDqwer456y.ism/playlist.mpd
+#EXTINF:-1 group-title="Прочее",RETRO MUSIC TV [OK]
+http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://myott.tv/images/172.png" group-title="Прочее",1+1 [OK]
+http://m3u8.ott.blue/C5UK_1plus1SD/mpegts?token=94450098895765784220366841698509
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/ukraina/enter-film.png" group-title="Прочее",ENTER-фильм [OK]
+http://ott.watch/stream/83K27DP6PU/322.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/efir/pervy-pl5.png" group-title="Прочее",Первый канал (+5) [Geo]
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R03_OTT_SIB_UUDE_1TV_ULAN/variant.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/turk/trt-1-hd.png" group-title="Прочее",TRT 1 [OK]
+http://tv-trt1.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/turk/trt-avaz.png" group-title="Прочее",TRT AVAZ TR [OK]
+https://tv-trtavaz.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/turk/trt-haber.png" group-title="Прочее",TRT HABER [OK]
+http://tv-trthaber.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/turk/trt-kurdi.png" group-title="Прочее",TRT KURDI [OK]
+http://tv-trtkurdi.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/1787.png" group-title="Прочее",TRT TURK [OK]
+http://tv-trtturk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/turk/trt-2.png" group-title="Прочее",TRT 2 [OK]
+http://tv-trt1-hls.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/IL/channel_14.png" group-title="Прочее",Channel 14 IL [OK]
+http://ott.watch/stream/83K27DP6PU/454.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/IL/kan11.png" group-title="Прочее",Channel 11 IL [OK]
+https://cdn3.wowza.com/5/RXJNMFI3VlVkOEFP/scottsdale/G0040_007/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/IL/reshet13.png" group-title="Прочее",Channel 13 IL [OK]
+https://sunplay-cdn.bitratelabs.com/live/local-channel-fhd/ch13-28754fda0a7f338e8fccfe7206ab9be8_1080p/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Прочее",Disney Junior [OK]
+http://88.212.15.50/live/test_disney_junior/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://media.boni-records.com/logo.png" group-title="Прочее",Music Channel [OK]
+https://m.cdntv.online/f/3z2tyixwanvb/Musica.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIwJ4lc.png" group-title="Прочее",Armenia 1 [OK]
+http://ott.watch/stream/83K27DP6PU/38.m3u8
+#EXTINF:-1 tvg-logo="http://epg.one/img2/2393.png" group-title="Прочее",ATV Kinoman [OK]
+http://185.57.68.33/237/mpegts
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/1894.png" group-title="Прочее",FreeNews [OK]
+http://cdntv.online/high/kf28bzwndi/1894.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/1117.png" group-title="Прочее",ШАЯН (Казань) [Geo]
+https://s45177.cdn.ngenix.net/hls/CH_R03_SHAYNTV/variant.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/kavkaz24.png" group-title="Прочее",Каскад-24 (Калининград) [Geo]
+http://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R01_KASKAD/variant.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/nika-tv.png" group-title="Прочее",Ника ТВ (Калуга) [Geo]
+http://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R01_NIKA/variant.m3u8
+#EXTINF:-1 tvg-logo="https://karnei4.github.io/convert/logo-z/80bf38d8c554d9aadecc24093b02cef8.png" group-title="Прочее",41 Регион (Камчатка) [Geo]
+http://dmi3y-tv.online/hls/zabava/region/DV_KAM/CH_41REG.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/efir/izvestia.png" group-title="Прочее",Известия (Кемерово) [Geo]
+http://dmi3y-tv.online/hls/zabava/region/KEM/CH_IZVEST_KEMR.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",Первый городской HD720 (Киров) [Geo]
+http://dmi3y-tv.online/hls/zabava/region/KIROV/CH_1GORODSKOYHD720.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/264.png" group-title="Прочее",Якутия 24 [Geo]
+http://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/tracks-v2a1/mono.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/521.png" group-title="Прочее",Моя Удмуртия [Geo]
+http://dmi3y-tv.online/hls/zabava/region/IZHSK/CH_MYUDMURTIA.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/525.png" group-title="Прочее",Дагестан [OK]
+https://dagestan.mediacdn.ru/cdn/dagestan/tracks-v3a1/index.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/539.png" group-title="Прочее",Астрахань 24 [OK]
+https://streaming.astrakhan.ru/astrakhan24/tracks-v2a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/bars.png" group-title="Прочее",Барс [OK]
+https://bl.rutube.ru/livestream/f79ff24ad16cf5f5eb52994647596d13/index.m3u8?s=ZrXipYUZHniVrAVSwMJWhQ&e=2070623501&scheme=https
+#EXTINF:-1 tvg-logo="https://i.imgur.com/O2miSLA.png" group-title="Прочее",Fox Life [OK]
+http://ott.watch/stream/83K27DP6PU/129.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2pAHdAi.png" group-title="Прочее",A1 [OK]
+http://cdntv.online/high/kf28bzwndi/109.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/6418.png" group-title="Прочее",Warner TV [PL] [OK]
+http://88.212.15.50/live/warner_tv/index.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/6419.png" group-title="Прочее",Travel Channel [PL] [OK]
+http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/6426.png" group-title="Прочее",TVN 24 [PL] [OK]
+https://bingbang.kotmiuaczek.workers.dev/?id=3342
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/6440.png" group-title="Прочее",TVP Info [PL] [OK]
+https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/6443.png" group-title="Прочее",Viasat History [PL] [OK]
+https://s7.iptv-24.net/1046/index.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/7552.png" group-title="Прочее",ТНТ4 (+4) [Geo]
+http://dmi3y-tv.online/hls/zabava/CH_TNT4_4.m3u8
+#EXTINF:-1 tvg-logo="https://karnei4.github.io/convert/logo-z/d7bb2debfd0a4fc26b7d615d21e79d48.png" group-title="Прочее",Че (+2) [Geo]
+http://dmi3y-tv.online/hls/zabava/CH_CHE_2.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/7593.png" group-title="Прочее",Че (+4) [Geo]
+http://dmi3y-tv.online/hls/zabava/CH_CHE_4.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/7563.png" group-title="Прочее",Че (+7) [Geo]
+http://dmi3y-tv.online/hls/zabava/CH_CHE_7.m3u8
+#EXTINF:-1 tvg-logo="https://iptv.itv.uz/uploads/iptv/channels/2023/05/26//0b8831589c48257ae66a279ebaea22f1-q-500x500.jpeg" group-title="Прочее",ТВЦ [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_TVC.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/667.png" group-title="Прочее",ТВ3 (+2) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_TV3_2.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/180.png" group-title="Прочее",ТВ3 (+4) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_TV3_4.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/efir/tvcentr-pl7.png" group-title="Прочее",ТВ3 (+7) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_TV3_7.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/564.png" group-title="Прочее",Звезда (+2) [Geo]
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ZVEZDA_CHEL/variant.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/565.png" group-title="Прочее",Звезда (+7) [Geo]
+http://dmi3y-tv.online/hls/zabava/48/CH_ZVEZDA_7.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",Shant Music [OK]
+http://cdntv.online/high/kf28bzwndi/1917.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EzjR1vo.png" group-title="Прочее",Asgabat [OK]
+https://alpha.tv.online.tm/hls/ch006.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",Turkmenistan Sport [OK]
+http://alpha.tv.online.tm/legacyhls/ch004_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",Arkadag [OK]
+https://alpha.tv.online.tm/hls/ch000.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",Область 45 HD720 (Курган) [Geo]
+http://dmi3y-tv.online/hls/zabava/region/KRG/CH_OBLAST45HD720.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",Такт 24 (Курск) [Geo]
+http://dmi3y-tv.online/hls/zabava/region/KURSK/CH_TAKT24.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/seym-kursk.png" group-title="Прочее",Сейм (Курск) [Geo]
+http://dmi3y-tv.online/hls/zabava/region/KURSK/CH_SEIM.m3u8
+#EXTINF:-1 tvg-logo="https://karnei4.github.io/convert/logo-z/fcf2c906d1b5a01bea5c9d4cf1314471.png" group-title="Прочее",Тува 24 (Кызыл) [Geo]
+http://dmi3y-tv.online/hls/zabava/region/TUVA/CH_TUVA24.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",Елец ТВ (Липецк) [Geo]
+http://dmi3y-tv.online/hls/zabava/region/LIPETSK/CH_ELETS.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/544.png" group-title="Прочее",Белгород 24 [OK]
+http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/547.png" group-title="Прочее",Волга (Н. Новгород) [Geo]
+http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/640x360@504/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/557.png" group-title="Прочее",Дзержинск [Geo]
+http://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R01_DZERZHINSK/variant.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/573.png" group-title="Прочее",Краснодар [Geo]
+http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Krasnodar/hls/1024x576@1272/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/576.png" group-title="Прочее",Майдан (Казань) [Geo]
+http://live-maidantv.cdnvideo.ru/maidantv/maidantv_480/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/577.png" group-title="Прочее",МиГ ТВ (Екатеринбург) [Geo]
+http://dmi3y-tv.online/hls/zabava/region/EKT/CH_MIGTV_KRASN.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/582.png" group-title="Прочее",Москва. Доверие [OK]
+http://37.110.54.93:4022/udp/225.77.32.173:5000
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/589.png" group-title="Прочее",Наши Города (Сургут) [OK]
+http://kogalimtv.servicecdn.ru/streams/775_913148/480n/index.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/590.png" group-title="Прочее",Ника [Geo]
+http://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/591.png" group-title="Прочее",ННТВ (Нижний Новгород) [Geo]
+http://live-nntv2.cdnvideo.ru/nntv2/cfd99gu0ai_nntv_tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/498.png" group-title="Прочее",A2 [OK]
+http://89.187.191.41/A2-HD-TR/video.m3u8
+#EXTINF:-1 tvg-logo="http://myott.tv/images/75.png" group-title="Прочее",Шокирующее [OK]
+http://ott.watch/stream/83K27DP6PU/75.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/1030.png" group-title="Прочее",Киносат [OK]
+http://5.188.221.43:8080/play/kinosat
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/8134.png" group-title="Прочее",Music Box [PL] [OK]
+http://ott.watch/stream/83K27DP6PU/319.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/11404.png" group-title="Прочее",Polsat Seriale [PL] [FLAKY]
+http://92.114.85.87:8014/play/a00a/index.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/11409.png" group-title="Прочее",Romance TV [PL] [FLAKY]
+http://92.114.85.87:8009/play/a00a/index.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/11413.png" group-title="Прочее",Stopklatka TV [PL] [FLAKY]
+http://92.114.85.87:8018/play/a004/index.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/11401.png" group-title="Прочее",Жизнь Глазова [OK]
+http://yellow.garant.tv/glazov24/stream.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/perec-int.png" group-title="Прочее",Перец [OK]
+http://213.91.179.28:8000/play/a0ay
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Ap7l2jC.png" group-title="Прочее",Turkmen Owazy [OK]
+http://217.174.225.146/legacyhls/ch005_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://kt.server-img.lfstrm.tv/images/channel_logos/logo_616e9a105e99fb18ad6d4737.png?width=140&height=80&quality=93" group-title="Прочее",Turkmenistan [OK]
+http://217.174.225.146/hls/ch007_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QVWBNGM.png" group-title="Прочее",Yaslyk [OK]
+http://217.174.225.146/hls/ch002_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/D7RBtZ2.png" group-title="Прочее",Altyn Asyr [OK]
+http://217.174.225.146/hls/ch001_720/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pWbJzr9.png" group-title="Прочее",Miras [OK]
+http://217.174.225.146/hls/ch003_720/index.m3u8
+#EXTINF:-1 tvg-logo="http://myott.tv/images/277.png" group-title="Прочее",Jurnal TV [OK]
+http://ott.watch/stream/83K27DP6PU/277.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XvYqpqG.png" group-title="Прочее",Noroc TV [OK]
+https://media.noroc.tv/noroc/bitrate_1080p.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",КАРИБУ (Магадан) [Geo]
+http://dmi3y-tv.online/hls/zabava/region/DV_MGDN/CH_KARIBU.m3u8
+#EXTINF:-1 tvg-logo="https://p.rapidnas.org/img/logos/efir/moskva-24.png" group-title="Прочее",Москва 24 (Москва) [Geo]
+http://dmi3y-tv.online/hls/zabava/region/MOS/CH_MOSKVA24.m3u8
+#EXTINF:-1 tvg-logo="http://iptv-content.rv77.pw/336x192/20321.png" group-title="Прочее",Москва Доверие (Москва) [Geo]
+http://dmi3y-tv.online/hls/zabava/region/MOS/CH_MOSKVADOVERIE.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/pervy-gorodskoy-omsk.png" group-title="Прочее",Первый городской (Киров) [Geo]
+https://rt-vlg-kirov-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_KIROV_PERVYGORODSKOY/variant.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/606.png" group-title="Прочее",Первый городской (Омск) [OK]
+http://cdntv.online/high/kf28bzwndi/606.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/619.png" group-title="Прочее",Первый областной (Орел) [Geo]
+http://rt-ct-orl-htlive.cdn.ngenix.net/hls/CH_R01_PERVOBL/variant.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/622.png" group-title="Прочее",Продвижение (Екатеринбург) [OK]
+http://streaming.astrakhan.ru/proastrakhanhd/tracks-v2a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/623.png" group-title="Прочее",Продвижение (Омск) [OK]
+http://video2.tvkkolpashevo.ru:8060/playlist.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/652.png" group-title="Прочее",РТС (Абакан) [OK]
+http://95.47.155.244:8001/play/a022
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",Своё ТВ (Ставрополь) [Geo]
+https://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R03_STV-PLUS/variant.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/672.png" group-title="Прочее",Тверской проспект [OK]
+http://stream.fastlnk.ru:88/Tverskojj_prospekt/index.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/675.png" group-title="Прочее",Тивиком (Улан-Удэ) [FLAKY]
+http://stream.trafjam.ru/tvcom/studio/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/677.png" group-title="Прочее",ТКР (Рязань) [Geo]
+https://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_RYAZ_TKP/variant.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/otv-chelyabinsk.png" group-title="Прочее",OTV (Латвия) [Geo]
+http://dmi3y-tv.online/hls/zabava/region/EKT/CH_OTVHD.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",Timeless Dizi Channel [OK]
+https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/uk/3/35/KINO_2_UA.png" group-title="Прочее",Кино 2 [OK]
+http://ott.watch/stream/83K27DP6PU/465.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",MiTV Сергей Бодров [Geo]
+https://tvccdn4.cdnvideo.ru/_cdn_auth/mp4_cdnvideo/high-wide/117/344.mp4
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/1804.png" group-title="Прочее",ТНТ (+2) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_TNT_2.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/5574.png" group-title="Прочее",ТНТ (+4) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_TNT_4.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/5523.png" group-title="Прочее",ТНТ (+7) [OK]
+http://dmi3y-tv.online/hls/DVB-T2/CH_TNT_7.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/413.png" group-title="Прочее",Пятый Канал (+2) [Geo]
+http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_2/variant.m3u8
+#EXTINF:-1 tvg-logo="https://broken.invalid/logo.png" group-title="Прочее",1+1 International [OK]
+https://m.cdntv.online/f/3z2tyixwanvb/Intouchables_2011.m3u8
+#EXTINF:-1 tvg-logo="http://epg.cdntv.online/img/1113.png" group-title="Прочее",ТЕТ [OK]
+http://ott.watch/stream/83K27DP6PU/338.m3u8
+#EXTINF:-1 tvg-logo="http://myott.tv/images/158.png" group-title="Прочее",ICTV [OK]
+http://ott.watch/stream/83K27DP6PU/158.m3u8
+#EXTINF:-1 tvg-logo="http://myott.tv/images/325.png" group-title="Прочее",Мега [OK]
+http://ott.watch/stream/83K27DP6PU/325.m3u8
+#EXTINF:-1 tvg-logo="http://myott.tv/images/270.png" group-title="Прочее",К1 [OK]
+http://ott.watch/stream/83K27DP6PU/270.m3u8
+#EXTINF:-1 tvg-logo="http://myott.tv/images/324.png" group-title="Прочее",К2 [OK]
+http://ott.watch/stream/83K27DP6PU/324.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/0788.png" group-title="Прочее",BTV [OK]
+http://213.91.179.28:8000/play/a03w
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/0785.png" group-title="Прочее",TV 1 [OK]
+http://ott.watch/stream/83K27DP6PU/172.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/0783.png" group-title="Прочее",2 TV [OK]
+http://ott.watch/stream/83K27DP6PU/173.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/0781.png" group-title="Прочее",LNK [OK]
+http://ott.watch/stream/83K27DP6PU/30.m3u8
+#EXTINF:-1 tvg-logo="http://1lot.tv/ch/7994.png" group-title="Прочее",LTV 7 [OK]
+http://ott.watch/stream/83K27DP6PU/371.m3u8
